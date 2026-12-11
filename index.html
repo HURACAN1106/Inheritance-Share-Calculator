@@ -1,0 +1,3937 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>한눈에 보는 법정상속 지분 계산기 (v7.75)</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <style>
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "맑은 고딕", sans-serif;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 16px;
+      background-color: #f3f5f7;
+      color: #333;
+      word-break: keep-all;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      color: #1a73e8;
+      font-size: 26px;
+      margin: 0 0 8px 0;
+      text-align: center;
+    }
+
+    .subtitle {
+      color: #5f6368;
+      font-size: 14px;
+      margin-bottom: 22px;
+      line-height: 1.6;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #3c4043;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #d5dbe1;
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: inherit;
+      background: #fff;
+      color: #333;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #1a73e8;
+      box-shadow: 0 0 0 3px rgba(26,115,232,0.12);
+    }
+
+    .compact-box {
+      border: 1px solid #dbe7ff;
+      background: #f8fbff;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .compact-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1a73e8;
+      margin-bottom: 14px;
+      border-bottom: 2px solid #dbe7ff;
+      padding-bottom: 8px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 140px;
+      gap: 14px;
+    }
+
+    .date-input-group {
+      display: flex;
+      gap: 8px;
+    }
+
+    .date-input-group input {
+      flex: 1;
+      min-width: 0;
+      text-align: center;
+    }
+
+    .section-box {
+      border: 1px solid #dadce0;
+      padding: 16px;
+      border-radius: 12px;
+      background: #fafafa;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: block;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 8px;
+      line-height: 1.5;
+    }
+
+    .info-box {
+      background: #e8f0fe;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      color: #1967d2;
+      margin-top: 12px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .warn-box {
+      background: #fff8e1;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #8a5700;
+      margin-top: 10px;
+      border: 1px solid #ffe082;
+      line-height: 1.6;
+    }
+
+    .person-box {
+      border: 1px solid #d8dde6;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 12px;
+      background: #fff;
+    }
+
+    .person-box-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a73e8;
+      margin-bottom: 10px;
+    }
+
+    .person-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 160px 110px;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .hoju-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .hoju-grid-2 .field-box {
+      min-width: 0;
+    }
+
+    .desc-tree-wrap { margin-top: 8px; }
+
+    .desc-item {
+      border: 1px solid #d8dde6;
+      background: #fff;
+      border-radius: 10px;
+      padding: 12px;
+      margin-top: 10px;
+    }
+
+    .desc-item.level-1 { border-left: 5px solid #1a73e8; }
+    .desc-item.level-2 { margin-left: 20px; border-left: 5px solid #34a853; }
+    .desc-item.level-3 { margin-left: 40px; border-left: 5px solid #fbbc05; }
+    .desc-item.level-4 { margin-left: 60px; border-left: 5px solid #8e63ce; }
+
+    .desc-head {
+      display: grid;
+      grid-template-columns: 1fr 140px 120px 170px 120px;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .desc-death,
+    .desc-spouse-toggle,
+    .hoju-spouse-toggle {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 10px;
+      margin-top: 10px;
+      align-items: center;
+    }
+
+    .desc-spouse-detail,
+    .hoju-spouse-detail {
+      display: none;
+      grid-template-columns: 1fr 150px 150px;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .desc-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .desc-children { margin-top: 10px; }
+
+    .mini-note {
+      font-size: 12px;
+      color: #5f6368;
+      line-height: 1.5;
+      margin-top: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      background: #eef3fd;
+      color: #1a73e8;
+    }
+
+    button {
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      padding: 13px 18px;
+      font-size: 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      font-weight: 700;
+      font-family: inherit;
+      margin-top: 6px;
+    }
+
+    .btn-sub { background: #5f6368; margin-top: 8px; }
+    .btn-danger { background: #dc3545 !important; }
+    .btn-green { background: #1e8e3e !important; }
+    .btn-purple { background: #7b1fa2 !important; }
+    .btn-orange { background: #ef6c00 !important; }
+    .btn-tree { background: linear-gradient(135deg, #0f9d94, #17bebb) !important; }
+
+    .result-box {
+      margin-top: 24px;
+      padding: 18px;
+      background: #f8fbff;
+      border-radius: 10px;
+      border: 1px solid #cce0ff;
+    }
+
+    .result-box h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: #1a73e8;
+      font-size: 20px;
+    }
+
+    .decedent-summary {
+      background: #fff;
+      border: 1px solid #d9e2f2;
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 12px;
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 1160px;
+      border-collapse: collapse;
+      background: white;
+    }
+
+    th, td {
+      border: 1px solid #e0e0e0;
+      padding: 10px 8px;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    th {
+      background-color: #f1f3f4;
+      font-weight: 700;
+      color: #3c4043;
+    }
+
+    .total-row td {
+      background-color: #e8f0fe;
+      font-weight: 700;
+      color: #1a73e8;
+      border-top: 2px solid #1a73e8;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #5f6368;
+      margin-top: 14px;
+      line-height: 1.6;
+    }
+
+    .result-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .result-actions button {
+      margin-top: 0;
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .mobile-cards { display: none; }
+
+    .result-card {
+      background: white;
+      border: 1px solid #d9e2f2;
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .result-card-name {
+      font-weight: 700;
+      color: #1a73e8;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+
+    .result-card-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 0;
+      border-bottom: 1px dashed #e6e6e6;
+      font-size: 14px;
+    }
+
+    .result-card-row:last-child { border-bottom: none; }
+    .result-card-label { color: #555; flex: 0 0 140px; }
+    .result-card-value { text-align: right; font-weight: 600; flex: 1; }
+
+    .result-card.total {
+      background: #e8f0fe;
+      border: 1px solid #bcd3ff;
+    }
+
+    .family-tree-panel {
+      margin-top: 24px;
+      background: #ffffff;
+      border: 1px solid #d9e2f2;
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .family-tree-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .family-tree-title {
+      color: #1a73e8;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .family-tree-canvas-wrap {
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid #d8ebff;
+      border-radius: 12px;
+      background: linear-gradient(to bottom, #f8fcff, #f1fbff);
+      padding: 18px 10px 24px;
+    }
+
+    .family-tree-fit-area {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      transform-origin: top center;
+    }
+
+    .org-tree {
+      display: inline-flex;
+      justify-content: center;
+    }
+
+    .org-tree ul {
+      padding-top: 20px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding-left: 0;
+      margin: 0;
+      gap: 4px;
+    }
+
+    .org-tree li {
+      list-style-type: none;
+      text-align: center;
+      position: relative;
+      padding: 20px 5px 0 5px;
+    }
+
+    .org-tree li::before,
+    .org-tree li::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 50%;
+      border-top: 2px solid #bdd5f3;
+      width: 50%;
+      height: 20px;
+    }
+
+    .org-tree li::after {
+      right: auto;
+      left: 50%;
+      border-left: 2px solid #bdd5f3;
+    }
+
+    .org-tree li:only-child::after,
+    .org-tree li:only-child::before {
+      display: none;
+    }
+
+    .org-tree li:only-child {
+      padding-top: 0;
+    }
+
+    .org-tree li:first-child::before,
+    .org-tree li:last-child::after {
+      border: 0 none;
+    }
+
+    .org-tree li:last-child::before {
+      border-right: 2px solid #bdd5f3;
+      border-radius: 0 6px 0 0;
+    }
+
+    .org-tree li:first-child::after {
+      border-radius: 6px 0 0 0;
+    }
+
+    .org-tree ul ul::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      border-left: 2px solid #bdd5f3;
+      width: 0;
+      height: 20px;
+    }
+
+    .tree-top-pair {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 8px;
+    }
+
+    .tree-top-card {
+      position: relative;
+    }
+
+    .tree-top-spouse::before {
+      content: '';
+      position: absolute;
+      left: -18px;
+      top: 48px;
+      width: 18px;
+      border-top: 2px solid #bdd5f3;
+    }
+
+    .tree-root-children {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .tree-root-children > ul {
+      padding-top: 10px;
+    }
+
+    .tree-root-children > ul::before {
+      top: -8px !important;
+      height: 18px !important;
+    }
+
+    .tree-person-pair {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 16px;
+      position: relative;
+    }
+
+    .tree-person-pair .tree-card-wrap {
+      position: relative;
+    }
+
+    .tree-person-pair .tree-card-wrap.spouse::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      top: 48px;
+      width: 16px;
+      border-top: 2px solid #bdd5f3;
+    }
+
+    .tree-branch-children {
+      position: relative;
+      margin-top: 8px;
+    }
+
+    .tree-branch-children > ul {
+      padding-top: 10px;
+    }
+
+    .tree-branch-children > ul::before {
+      top: -8px !important;
+      height: 18px !important;
+    }
+
+    .tree-card {
+      display: inline-block;
+      width: 188px;
+      min-height: 126px;
+      padding: 10px 10px 12px;
+      border-radius: 14px;
+      border: 2px solid #d5dbe1;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      vertical-align: top;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .tree-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+    }
+
+    .tree-card.decedent {
+      border-color: #1a73e8;
+      background: linear-gradient(180deg, #eef6ff 0%, #dcecff 100%);
+    }
+
+    .tree-card.spouse-main {
+      border-color: #0f9d94;
+      background: linear-gradient(180deg, #eefdfa 0%, #d9f6f2 100%);
+    }
+
+    .tree-card.branch-spouse {
+      border-color: #26a69a;
+      background: linear-gradient(180deg, #f0fffc 0%, #e0faf5 100%);
+    }
+
+    .tree-card.gen-1 {
+      border-color: #4e79a7;
+      background: linear-gradient(180deg, #f3f8ff 0%, #e7f1ff 100%);
+    }
+
+    .tree-card.gen-2 {
+      border-color: #34a853;
+      background: linear-gradient(180deg, #f3fff6 0%, #e3f6e8 100%);
+    }
+
+    .tree-card.gen-3 {
+      border-color: #f4b400;
+      background: linear-gradient(180deg, #fffdf2 0%, #fff4cc 100%);
+    }
+
+    .tree-card.gen-4 {
+      border-color: #8e63ce;
+      background: linear-gradient(180deg, #fcf7ff 0%, #f0e7ff 100%);
+    }
+
+    .tree-card.simple {
+      border-color: #7b1fa2;
+      background: linear-gradient(180deg, #faf5ff 0%, #f2e8ff 100%);
+    }
+
+    .tree-card.dead {
+      border-color: #dc3545 !important;
+      background: linear-gradient(180deg, #fff7f7 0%, #ffe3e6 100%) !important;
+    }
+
+    .tree-role {
+      font-size: 11px;
+      font-weight: 700;
+      color: #5f6368;
+      margin-bottom: 5px;
+    }
+
+    .tree-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #174ea6;
+      line-height: 1.35;
+    }
+
+    .tree-card.spouse-main .tree-name { color: #0b6b65; }
+    .tree-card.branch-spouse .tree-name { color: #16756d; }
+    .tree-card.gen-1 .tree-name { color: #174ea6; }
+    .tree-card.gen-2 .tree-name { color: #1f6e35; }
+    .tree-card.gen-3 .tree-name { color: #8a6300; }
+    .tree-card.gen-4 .tree-name { color: #663399; }
+    .tree-card.simple .tree-name { color: #6a1b9a; }
+    .tree-card.dead .tree-name { color: #8b2f39 !important; }
+
+    .tree-meta {
+      margin-top: 7px;
+      font-size: 11px;
+      line-height: 1.45;
+      color: #4d5b75;
+      white-space: normal;
+    }
+
+    .tree-card.spouse-main .tree-meta { color: #3f6f6a; }
+    .tree-card.branch-spouse .tree-meta { color: #4a6f6a; }
+    .tree-card.gen-1 .tree-meta { color: #4d5b75; }
+    .tree-card.gen-2 .tree-meta { color: #40624a; }
+    .tree-card.gen-3 .tree-meta { color: #6b6138; }
+    .tree-card.gen-4 .tree-meta { color: #5f5377; }
+    .tree-card.dead .tree-meta { color: #7a4a52 !important; }
+
+    .tree-share {
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px dashed rgba(26,115,232,0.18);
+      font-size: 11px;
+      line-height: 1.5;
+      color: #1a73e8;
+      font-weight: 700;
+    }
+
+    .tree-card.spouse-main .tree-share {
+      color: #0b6b65;
+      border-top-color: rgba(15,157,148,0.28);
+    }
+
+    .tree-card.branch-spouse .tree-share {
+      color: #16756d;
+      border-top-color: rgba(38,166,154,0.28);
+    }
+
+    .tree-card.gen-1 .tree-share {
+      color: #174ea6;
+      border-top-color: rgba(78,121,167,0.28);
+    }
+
+    .tree-card.gen-2 .tree-share {
+      color: #1f6e35;
+      border-top-color: rgba(52,168,83,0.25);
+    }
+
+    .tree-card.gen-3 .tree-share {
+      color: #8a6300;
+      border-top-color: rgba(244,180,0,0.35);
+    }
+
+    .tree-card.gen-4 .tree-share {
+      color: #663399;
+      border-top-color: rgba(142,99,206,0.28);
+    }
+
+    .tree-card.simple .tree-share {
+      color: #6a1b9a;
+      border-top-color: rgba(123,31,162,0.25);
+    }
+
+    .tree-card.dead .tree-share {
+      color: #8b2f39 !important;
+      border-top-color: rgba(220,53,69,0.18) !important;
+    }
+
+    .tree-badge {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: #eef3fd;
+      color: #1a73e8;
+    }
+
+    .tree-card.spouse-main .tree-badge {
+      background: #dff7f3;
+      color: #0b6b65;
+    }
+
+    .tree-card.branch-spouse .tree-badge {
+      background: #e5faf6;
+      color: #16756d;
+    }
+
+    .tree-card.gen-1 .tree-badge {
+      background: #e7f1ff;
+      color: #174ea6;
+    }
+
+    .tree-card.gen-2 .tree-badge {
+      background: #e6f4ea;
+      color: #1f6e35;
+    }
+
+    .tree-card.gen-3 .tree-badge {
+      background: #fff7db;
+      color: #8a6300;
+    }
+
+    .tree-card.gen-4 .tree-badge {
+      background: #f2e8ff;
+      color: #663399;
+    }
+
+    .tree-card.dead .tree-badge {
+      background: #ffe3e6 !important;
+      color: #8b2f39 !important;
+    }
+
+    .hidden { display: none !important; }
+
+    .copyright {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+    }
+
+    @media (max-width: 768px) {
+      body { padding: 10px; }
+      .card { padding: 14px; }
+      h1 { font-size: 20px; }
+      .subtitle { font-size: 13px; }
+
+      .grid-2,
+      .grid-3,
+      .person-grid-3,
+      .desc-head,
+      .desc-death,
+      .desc-spouse-toggle,
+      .desc-spouse-detail,
+      .hoju-grid-2,
+      .hoju-spouse-toggle,
+      .hoju-spouse-detail {
+        grid-template-columns: 1fr;
+      }
+
+      .result-actions { flex-direction: column; }
+      .table-wrap { display: none; }
+      .mobile-cards { display: block; }
+
+      .tree-card {
+        width: 154px;
+        min-height: 116px;
+        padding: 8px 8px 10px;
+      }
+
+      .tree-name { font-size: 13px; }
+      .tree-meta, .tree-share, .tree-role { font-size: 10px; }
+
+      .tree-top-spouse::before,
+      .tree-person-pair .tree-card-wrap.spouse::before {
+        top: 42px;
+      }
+
+      .tree-person-pair {
+        gap: 12px;
+      }
+    }
+
+    @media print {
+      body { background: white; padding: 0; }
+      .no-print { display: none !important; }
+      .copyright { display: block !important; }
+      .family-tree-panel { display: none !important; }
+    }
+  </style>
+</head>
+
+<body onload="initPage()">
+  <div class="card">
+    <h1>한눈에 보는 법정상속 지분 계산기 (v7.75)</h1>
+
+    <div class="subtitle">
+      구민법·현행 민법 기준 법정 상속 지분 및 상속금액 계산
+    </div>
+
+    <div class="compact-box no-print">
+      <div class="compact-title">피상속인 정보</div>
+
+      <div class="grid-2">
+        <div>
+          <label>피상속인 성명</label>
+          <input type="text" id="decedentName" value="피상속인" oninput="syncDefaultSpouseName()">
+        </div>
+
+        <div>
+          <label>피상속인 생년월일</label>
+          <input type="text" id="decedentBirth" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:14px;">
+        <div>
+          <label>피상속인 사망일자</label>
+          <div class="date-input-group">
+            <input type="number" id="deathYear" placeholder="YYYY" oninput="switchEra()">
+            <input type="number" id="deathMonth" placeholder="MM" oninput="switchEra()">
+            <input type="number" id="deathDay" placeholder="DD" oninput="switchEra()">
+          </div>
+        </div>
+
+        <div>
+          <label>총 상속재산 금액(원)</label>
+          <input type="text" id="totalAmount" value="100,000,000" oninput="formatAmount(this)">
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:14px;">
+        <div>
+          <label>배우자 존재 여부</label>
+          <select id="commonSpouseExists" onchange="toggleCommonSpouseArea(); switchEra(); syncDefaultSpouseName();">
+            <option value="no" selected>없음</option>
+            <option value="yes">있음</option>
+          </select>
+        </div>
+
+        <div id="commonSpouseAliveWrap" style="display:none;">
+          <label>생존여부</label>
+          <select id="commonSpouseAlive">
+            <option value="yes" selected>생존</option>
+            <option value="no">사망</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="commonSpouseArea" style="display:none; margin-top:14px;">
+        <div class="grid-2">
+          <div>
+            <label>배우자 성명</label>
+            <input type="text" id="commonSpouseName" placeholder="배우자 성명">
+          </div>
+
+          <div>
+            <label>배우자 생년월일</label>
+            <input type="text" id="commonSpouseBirth" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+          </div>
+        </div>
+      </div>
+
+      <div class="info-box" id="eraNotice"></div>
+    </div>
+
+    <div id="eraOldLaw" class="section-box no-print" style="display:none; border-color:#ffe0b2; background:#fffaf3;">
+      <span class="section-title" style="color:#ef6c00; border-color:#ffd59e;">📜 [구민법] 상속인 설정</span>
+
+      <div class="person-box">
+        <div class="person-box-title">호주상속인 여부</div>
+
+        <div class="hoju-grid-2">
+          <div class="field-box">
+            <label>호주상속인 상태</label>
+            <select id="hasHojuHeir" onchange="toggleHojuInput()">
+              <option value="alive">호주상속인 생존</option>
+              <option value="alive_spouse">배우자가 호주상속인</option>
+              <option value="dead_branch">호주상속인 사망</option>
+              <option value="none">호주상속인 없음</option>
+            </select>
+          </div>
+
+          <div class="field-box" id="row_hoju_name">
+            <label>호주상속인 성명</label>
+            <input type="text" id="name_hoju" value="장남" oninput="syncHojuSpouseDefaultName()">
+          </div>
+        </div>
+
+        <div class="hoju-grid-2">
+          <div class="field-box" id="row_hoju_birth">
+            <label>호주상속인 생년월일</label>
+            <input type="text" id="hojuBirth" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+          </div>
+
+          <div class="field-box" id="row_hoju_death" style="display:none;">
+            <label>호주상속인 사망일자</label>
+            <input type="text" id="hojuDeathDate" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+          </div>
+        </div>
+
+        <div id="hojuSpouseToggleWrap" class="hoju-spouse-toggle" style="display:none;">
+          <div><label>호주상속인 배우자 정보</label></div>
+          <div>
+            <select id="hojuSpouseExists" onchange="toggleHojuSpouseDetail(); syncHojuSpouseDefaultName();">
+              <option value="no">없음</option>
+              <option value="yes">있음</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="hojuSpouseDetail" class="hoju-spouse-detail">
+          <div>
+            <label>호주상속인 배우자 성명</label>
+            <input type="text" id="hojuSpouseName" placeholder="호주상속인의 배우자 성명">
+          </div>
+
+          <div>
+            <label>배우자 생년월일</label>
+            <input type="text" id="hojuSpouseBirth" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+          </div>
+
+          <div>
+            <label>배우자 생존 여부</label>
+            <select id="hojuSpouseAlive">
+              <option value="yes">생존</option>
+              <option value="no">사망</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="person-box" id="oldHojuBranchBox" style="display:none;">
+        <div class="person-box-title">호주상속인 상속 정보 (최대 4대)</div>
+
+        <div class="mini-note">
+          호주상속인 사망일자를 입력하지 않으면 현재 민법 기준으로 계산합니다.
+        </div>
+
+        <div id="oldHojuTree" class="desc-tree-wrap"></div>
+        <button type="button" class="btn-sub" onclick="addOldLawRoot('oldHojuTree', '호주상속인', 'hoju')">호주상속인 자녀 추가</button>
+      </div>
+
+      <div class="person-box">
+        <div class="person-box-title">아들 정보 (최대 4대)</div>
+        <div id="oldSonsTree" class="desc-tree-wrap"></div>
+        <button type="button" class="btn-sub" onclick="addOldLawRoot('oldSonsTree', '아들', 'sons')">아들 추가</button>
+      </div>
+
+      <div class="person-box">
+        <div class="person-box-title">미혼 딸 정보 (최대 4대)</div>
+        <div id="oldUnmDaughtersTree" class="desc-tree-wrap"></div>
+        <button type="button" class="btn-sub" onclick="addOldLawRoot('oldUnmDaughtersTree', '미혼딸', 'unmarried_daughters')">미혼 딸 추가</button>
+      </div>
+
+      <div class="person-box">
+        <div class="person-box-title">기혼 딸 정보 (최대 4대)</div>
+        <div id="oldMarDaughtersTree" class="desc-tree-wrap"></div>
+        <button type="button" class="btn-sub" onclick="addOldLawRoot('oldMarDaughtersTree', '기혼딸', 'married_daughters')">기혼 딸 추가</button>
+      </div>
+
+      <div class="person-box">
+        <div class="person-box-title">형제자매 정보</div>
+        <div id="oldSiblingsContainer"></div>
+        <button type="button" class="btn-sub" onclick="addSimplePerson('oldSiblingsContainer', '형제자매')">형제자매 추가</button>
+      </div>
+    </div>
+
+    <div id="eraNewLaw" class="section-box no-print" style="display:none; border-color:#cce0ff; background:#f8fbff;">
+      <span class="section-title" style="color:#1a73e8; border-color:#cce0ff;">⚖️ [현행 민법] 상속인 설정</span>
+
+      <div class="person-box">
+        <div class="person-box-title">직계비속 정보 (최대 4대)</div>
+        <div class="mini-note">
+          각 노드가 사망한 경우 사망일자와 배우자 정보를 입력합니다.
+        </div>
+        <div id="descendantsContainer" class="desc-tree-wrap"></div>
+        <button type="button" class="btn-sub" onclick="addDescendantRoot()">자녀 추가</button>
+      </div>
+
+      <div class="person-box">
+        <div class="person-box-title">직계존속 정보</div>
+        <div id="parentsContainer"></div>
+        <button type="button" class="btn-sub" onclick="addSimplePerson('parentsContainer', '직계존속')">직계존속 추가</button>
+      </div>
+
+      <div class="person-box">
+        <div class="person-box-title">형제자매 정보</div>
+        <div id="newSiblingsContainer"></div>
+        <button type="button" class="btn-sub" onclick="addSimplePerson('newSiblingsContainer', '형제자매')">형제자매 추가</button>
+      </div>
+    </div>
+
+    <button type="button" class="no-print" onclick="calculateInheritance()">상속 지분 및 금액 계산하기</button>
+
+    <div id="resultContainer" style="display:none;" class="result-box">
+      <div id="captureArea">
+        <h3>📊 계산 결과</h3>
+
+        <div id="decedentSummary" class="decedent-summary"></div>
+
+        <p id="appliedLawInfo" style="display:none;"></p>
+
+        <div id="calculationWarnings" class="warn-box" style="display:none;"></div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>상속인 성명</th>
+                <th>생년월일</th>
+                <th>피상속인과의 관계</th>
+                <th>민법상 지분</th>
+                <th>상속 지분 분수</th>
+                <th>산출 상속 금액</th>
+                <th>비고</th>
+              </tr>
+            </thead>
+            <tbody id="resultTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="mobile-cards" id="mobileResultCards"></div>
+      </div>
+
+      <div id="familyTreePanel" class="family-tree-panel hidden">
+        <div class="family-tree-header">
+          <div id="familyTreeDynamicTitle" class="family-tree-title">🎄 피상속인의 상속 지분 가계도</div>
+          <button type="button" class="btn-orange no-print" style="width:auto; margin-top:0;" onclick="printFamilyTree()">가계도 출력</button>
+        </div>
+
+        <div class="family-tree-canvas-wrap">
+          <div id="familyTreeFitArea" class="family-tree-fit-area">
+            <div id="familyTreeCanvas"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="result-actions no-print">
+        <button type="button" class="btn-green" onclick="saveResultAsPDF()">계산결과 PDF 저장</button>
+        <button type="button" class="btn-tree" onclick="toggleFamilyTree()">가계도 보기</button>
+        <button type="button" class="btn-orange" onclick="printFamilyTree()">가계도 출력</button>
+        <button type="button" class="btn-purple" onclick="saveResultAsCSV()">엑셀용 CSV 저장</button>
+      </div>
+
+      <div class="note" id="lawNote"></div>
+    </div>
+
+    <div class="copyright">© 2027 Taehyeok Kwon. All rights reserved.</div>
+  </div>
+
+  <script>
+    let latestResults = [];
+    let latestTotalWeight = 0;
+    let latestWarnings = [];
+    let latestDecedentInfo = null;
+    let descIdSeq = 0;
+
+    function initPage() {
+      setTodayAsDeathDate();
+      formatAmount(document.getElementById('totalAmount'));
+      toggleCommonSpouseArea();
+      switchEra();
+      toggleHojuInput();
+      syncDefaultSpouseName();
+      syncHojuSpouseDefaultName();
+      window.addEventListener('resize', fitFamilyTreeToContainer);
+    }
+
+    function getCurrentEraCode() {
+      const y = parseInt(document.getElementById('deathYear').value) || 0;
+      const m = parseInt(document.getElementById('deathMonth').value) || 1;
+      const d = parseInt(document.getElementById('deathDay').value) || 1;
+      if (!y) return 'law_current';
+      return getEraCode(y, m, d);
+    }
+
+    function syncDefaultSpouseName() {
+      const spouseExists = document.getElementById('commonSpouseExists').value === 'yes';
+      const spouseInput = document.getElementById('commonSpouseName');
+      const decedentName = getDecedentName();
+      const defaultName = `${decedentName}의 배우자`;
+
+      if (!spouseExists || !spouseInput) return;
+
+      const current = spouseInput.value.trim();
+      if (!current || current.endsWith('의 배우자')) {
+        spouseInput.value = defaultName;
+      }
+    }
+
+    function syncHojuSpouseDefaultName() {
+      const show = document.getElementById('hasHojuHeir').value === 'dead_branch';
+      const exists = document.getElementById('hojuSpouseExists').value === 'yes';
+      const input = document.getElementById('hojuSpouseName');
+      const hojuName = document.getElementById('name_hoju').value.trim() || '호주상속인';
+      if (!show || !exists || !input) return;
+
+      const current = input.value.trim();
+      if (!current || current === '배우자' || current.endsWith('의 배우자')) {
+        input.value = `${hojuName}의 배우자`;
+      }
+    }
+
+    function syncDescSpouseNameByNode(node) {
+      if (!node) return;
+      const personName = node.querySelector('.desc-name')?.value.trim() || '';
+      const spouseSelect = node.querySelector('.desc-spouse-exists');
+      const spouseInput = node.querySelector('.desc-spouse-name');
+      if (!spouseSelect || !spouseInput) return;
+      if (spouseSelect.value !== 'yes') return;
+
+      const current = spouseInput.value.trim();
+      if (!current || current === '배우자' || current.endsWith('의 배우자')) {
+        spouseInput.value = personName ? `${personName}의 배우자` : '배우자';
+      }
+    }
+
+    function autoFillDescSpouseName(selectEl) {
+      const wrapper = selectEl.closest('.desc-item');
+      if (!wrapper) return;
+      syncDescSpouseNameByNode(wrapper);
+    }
+
+    function toggleCommonSpouseArea() {
+      const exists = document.getElementById('commonSpouseExists').value === 'yes';
+
+      document.getElementById('commonSpouseArea').style.display = exists ? 'block' : 'none';
+      document.getElementById('commonSpouseAliveWrap').style.display = exists ? 'block' : 'none';
+    }
+
+    function toggleHojuSpouseDetail() {
+      const show = document.getElementById('hasHojuHeir').value === 'dead_branch';
+      const exists = document.getElementById('hojuSpouseExists').value === 'yes';
+      document.getElementById('hojuSpouseDetail').style.display = (show && exists) ? 'grid' : 'none';
+    }
+
+    function formatAmount(input) {
+      let value = input.value.replace(/[^0-9]/g, '');
+      if (value === '') {
+        input.value = '';
+        return;
+      }
+      input.value = Number(value).toLocaleString('ko-KR');
+    }
+
+    function formatBirthInput(value) {
+      const numbers = value.replace(/[^0-9]/g, '').slice(0, 8);
+      if (numbers.length <= 4) return numbers;
+      if (numbers.length <= 6) return `${numbers.slice(0, 4)}-${numbers.slice(4)}`;
+      return `${numbers.slice(0, 4)}-${numbers.slice(4, 6)}-${numbers.slice(6, 8)}`;
+    }
+
+    function digitsOnly(value) {
+      return String(value || '').replace(/[^0-9]/g, '');
+    }
+
+    function getAmountNumber() {
+      const raw = document.getElementById('totalAmount').value.replace(/,/g, '').trim();
+      return raw === '' ? 0 : parseInt(raw, 10);
+    }
+
+    function setTodayAsDeathDate() {
+      const today = new Date();
+      document.getElementById('deathYear').value = today.getFullYear();
+      document.getElementById('deathMonth').value = today.getMonth() + 1;
+      document.getElementById('deathDay').value = today.getDate();
+    }
+
+    function getDecedentName() {
+      return document.getElementById('decedentName').value.trim() || '피상속인';
+    }
+
+    function getDecedentInfo() {
+      const y = parseInt(document.getElementById('deathYear').value) || 0;
+      const m = parseInt(document.getElementById('deathMonth').value) || 0;
+      const d = parseInt(document.getElementById('deathDay').value) || 0;
+
+      return {
+        name: getDecedentName(),
+        birth: digitsOnly(document.getElementById('decedentBirth').value.trim()),
+        death: `${String(y).padStart(4,'0')}${String(m).padStart(2,'0')}${String(d).padStart(2,'0')}`
+      };
+    }
+
+    function getMainSpouse() {
+      const exists = document.getElementById('commonSpouseExists').value === 'yes';
+      if (!exists) return null;
+
+      const name = document.getElementById('commonSpouseName').value.trim();
+      const birth = digitsOnly(document.getElementById('commonSpouseBirth').value.trim());
+      const alive = document.getElementById('commonSpouseAlive').value === 'yes';
+
+      if (!name) return null;
+
+      return { name, birth, alive };
+    }
+
+    function toggleHojuInput() {
+      const type = document.getElementById('hasHojuHeir').value;
+      const hojuNameWrap = document.getElementById('row_hoju_name');
+      const hojuBirthWrap = document.getElementById('row_hoju_birth');
+      const hojuDeathWrap = document.getElementById('row_hoju_death');
+      const hojuNameInput = document.getElementById('name_hoju');
+
+      hojuNameWrap.style.display = (type === 'alive' || type === 'dead_branch') ? 'block' : 'none';
+      hojuBirthWrap.style.display = (type === 'alive' || type === 'dead_branch') ? 'block' : 'none';
+      hojuDeathWrap.style.display = (type === 'dead_branch') ? 'block' : 'none';
+
+      document.getElementById('hojuSpouseToggleWrap').style.display = (type === 'dead_branch') ? 'grid' : 'none';
+      document.getElementById('oldHojuBranchBox').style.display = (type === 'dead_branch') ? 'block' : 'none';
+
+      if ((type === 'alive' || type === 'dead_branch') && hojuNameInput && !hojuNameInput.value.trim()) {
+        hojuNameInput.value = '장남';
+      }
+
+      if (type !== 'dead_branch') {
+        document.getElementById('hojuSpouseExists').value = 'no';
+        document.getElementById('hojuSpouseDetail').style.display = 'none';
+      } else {
+        toggleHojuSpouseDetail();
+        syncHojuSpouseDefaultName();
+      }
+    }
+
+    function getNextSimpleName(containerId, label) {
+      const container = document.getElementById(containerId);
+      const rows = container.querySelectorAll('.person-grid-3');
+      return `${label}${rows.length + 1}`;
+    }
+
+    function getGenerationName(depth) {
+      if (depth === 1) return '자녀';
+      if (depth === 2) return '손자녀';
+      if (depth === 3) return '증손자녀';
+      if (depth === 4) return '고손자녀';
+      return '직계비속';
+    }
+
+    function setDefaultNodeName(node) {
+      const depth = parseInt(node.dataset.depth, 10);
+      const branchType = node.dataset.branchType || 'current';
+      const rootType = node.dataset.rootType || '자녀';
+      const nameInput = node.querySelector('.desc-name');
+      if (!nameInput) return;
+      if (nameInput.value.trim()) return;
+
+      const parentContainer = node.parentElement;
+      const sameLevelNodes = Array.from(parentContainer.children).filter(el => el.classList && el.classList.contains('desc-item'));
+      const index = sameLevelNodes.indexOf(node) + 1;
+
+      if (branchType === 'hoju') {
+        if (depth === 2) nameInput.value = `손자녀${index}`;
+        else if (depth === 3) nameInput.value = `증손자녀${index}`;
+        else if (depth === 4) nameInput.value = `고손자녀${index}`;
+        else nameInput.value = `자녀${index}`;
+      } else {
+        if (depth === 1) nameInput.value = `${rootType}${index}`;
+        else nameInput.value = `${getGenerationName(depth)}${index}`;
+      }
+
+      syncDescSpouseNameByNode(node);
+    }
+
+    function toggleNodeSpouse(selectEl) {
+      const wrapper = selectEl.closest('.desc-item');
+      const spouseDetail = wrapper.querySelector('.desc-spouse-detail');
+      spouseDetail.style.display = selectEl.value === 'yes' ? 'grid' : 'none';
+      if (selectEl.value === 'yes') autoFillDescSpouseName(selectEl);
+    }
+
+    function toggleDeathDate(selectEl) {
+      const wrapper = selectEl.closest('.desc-item');
+      const deathRow = wrapper.querySelector('.desc-death');
+      const deathDateWrap = wrapper.querySelector('.desc-death-date-wrap');
+      const spouseToggleWrap = wrapper.querySelector('.desc-spouse-toggle');
+      const spouseDetailWrap = wrapper.querySelector('.desc-spouse-detail');
+      const spouseSelect = wrapper.querySelector('.desc-spouse-exists');
+      const addChildBtn = wrapper.querySelector('.desc-actions');
+
+      const isDead = selectEl.value === 'no';
+
+      deathRow.style.display = isDead ? 'grid' : 'none';
+      deathDateWrap.style.display = isDead ? 'block' : 'none';
+      spouseToggleWrap.style.display = isDead ? 'grid' : 'none';
+      addChildBtn.style.display = isDead ? 'flex' : 'none';
+
+      if (!isDead) {
+        spouseSelect.value = 'no';
+        spouseDetailWrap.style.display = 'none';
+      } else {
+        spouseDetailWrap.style.display = spouseSelect.value === 'yes' ? 'grid' : 'none';
+        if (spouseSelect.value === 'yes') autoFillDescSpouseName(spouseSelect);
+      }
+    }
+
+    function getEraCode(y, m, d) {
+      const dateVal = y * 10000 + m * 100 + d;
+      if (dateVal <= 19781231) return 'law_1960';
+      if (dateVal <= 19901231) return 'law_1979';
+      return 'law_current';
+    }
+
+    function getEraCodeByDateDigits(dateDigits) {
+      if (!dateDigits || dateDigits.length !== 8) return null;
+      const y = parseInt(dateDigits.slice(0, 4), 10);
+      const m = parseInt(dateDigits.slice(4, 6), 10);
+      const d = parseInt(dateDigits.slice(6, 8), 10);
+      return getEraCode(y, m, d);
+    }
+
+    function switchEra() {
+      const y = parseInt(document.getElementById('deathYear').value) || 0;
+      const m = parseInt(document.getElementById('deathMonth').value) || 1;
+      const d = parseInt(document.getElementById('deathDay').value) || 1;
+      if (y === 0) return;
+
+      const era = getEraCode(y, m, d);
+      const noticeElem = document.getElementById('eraNotice');
+      const boxOldLaw = document.getElementById('eraOldLaw');
+      const boxNewLaw = document.getElementById('eraNewLaw');
+
+      if (era === 'law_1960' || era === 'law_1979') {
+        noticeElem.innerHTML = `📜 <b>구민법 계산 영역</b><br>호주상속인, 배우자, 아들·미혼 딸·기혼 딸 차등 구조와 대습 재귀를 반영합니다.`;
+        boxOldLaw.style.display = 'block';
+        boxNewLaw.style.display = 'none';
+      } else {
+        noticeElem.innerHTML = `✅ <b>현행 계산 영역</b><br>배우자, 직계비속 대습상속 4대, 직계존속·형제자매 순위를 반영합니다.`;
+        boxOldLaw.style.display = 'none';
+        boxNewLaw.style.display = 'block';
+      }
+    }
+
+    function addSimplePerson(containerId, label) {
+      const container = document.getElementById(containerId);
+      const wrapper = document.createElement('div');
+      wrapper.className = 'person-grid-3';
+      const defaultName = getNextSimpleName(containerId, label);
+
+      wrapper.innerHTML = `
+        <input type="text" placeholder="${label} 성명" class="person-name" value="${defaultName}">
+        <input type="text" placeholder="생년월일 8자리" class="person-birth" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+        <button type="button" class="btn-danger" style="margin-top:0;" onclick="this.parentElement.remove()">삭제</button>
+      `;
+      container.appendChild(wrapper);
+    }
+
+    function getSimplePersons(containerId, type, weight) {
+      const container = document.getElementById(containerId);
+      const rows = container.querySelectorAll('.person-grid-3');
+      const list = [];
+
+      rows.forEach((row, index) => {
+        const name = row.querySelector('.person-name').value.trim();
+        const birth = digitsOnly(row.querySelector('.person-birth').value.trim());
+        if (name) list.push({ name, birth, type, weight, inputOrder: index });
+      });
+
+      return list;
+    }
+
+    function addDescendantRoot() {
+      const container = document.getElementById('descendantsContainer');
+      const node = createDescendantNode(1, '자녀', false, 'current');
+      container.appendChild(node);
+      setDefaultNodeName(node);
+    }
+
+    function applyOldLawStatusDefault(node, rootType, branchType) {
+      const statusSelect = node.querySelector('.desc-oldlaw-status');
+      if (!statusSelect) return;
+
+      if (branchType === 'hoju') return statusSelect.value = 'hoju';
+      if (rootType === '아들') return statusSelect.value = 'male';
+      if (rootType === '미혼딸') return statusSelect.value = 'unmarried_daughter';
+      if (rootType === '기혼딸') return statusSelect.value = 'married_daughter';
+      statusSelect.value = 'male';
+    }
+
+    function addOldLawRoot(containerId, rootType, branchType) {
+      const container = document.getElementById(containerId);
+      const startDepth = branchType === 'hoju' ? 2 : 1;
+      const node = createDescendantNode(startDepth, rootType, true, branchType);
+      node.dataset.rootType = rootType;
+      node.dataset.branchType = branchType;
+      container.appendChild(node);
+      setDefaultNodeName(node);
+      applyOldLawStatusDefault(node, rootType, branchType);
+    }
+
+    function getRelationLabelByDepth(depth) {
+      if (depth === 1) return '자녀';
+      if (depth === 2) return '손자녀';
+      if (depth === 3) return '증손자녀';
+      if (depth === 4) return '고손자녀';
+      return '직계비속';
+    }
+
+    function getOldLawRootLabel(rootType) {
+      if (rootType === '아들') return '아들';
+      if (rootType === '미혼딸') return '미혼 딸';
+      if (rootType === '기혼딸') return '기혼 딸';
+      if (rootType === '호주상속인') return '호주상속인';
+      return '자녀';
+    }
+
+    function createDescendantNode(depth, rootTypeLabel = '자녀', isOldLaw = false, branchType = 'current') {
+      descIdSeq++;
+      const wrapper = document.createElement('div');
+      wrapper.className = `desc-item level-${depth}`;
+      wrapper.dataset.depth = depth;
+      wrapper.dataset.nodeId = `desc_${descIdSeq}`;
+      wrapper.dataset.rootType = rootTypeLabel;
+      wrapper.dataset.oldlaw = isOldLaw ? 'yes' : 'no';
+      wrapper.dataset.branchType = branchType;
+
+      let label = depth === 1 ? rootTypeLabel : getRelationLabelByDepth(depth);
+      if (isOldLaw && branchType === 'hoju' && depth === 2) label = '호주상속인(손자녀)';
+
+      wrapper.innerHTML = `
+        <div class="desc-head">
+          <div>
+            <label>${label} 성명 <span class="badge">${depth}대</span></label>
+            <input type="text" class="desc-name" placeholder="${label} 성명" oninput="syncDescSpouseNameByNode(this.closest('.desc-item'))">
+          </div>
+
+          <div>
+            <label>생년월일</label>
+            <input type="text" class="desc-birth" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+          </div>
+
+          <div>
+            <label>생존 여부</label>
+            <select class="desc-alive" onchange="toggleDeathDate(this)">
+              <option value="yes">생존</option>
+              <option value="no">사망</option>
+            </select>
+          </div>
+
+          ${isOldLaw ? `
+          <div>
+            <label>구민법상 지위</label>
+            <select class="desc-oldlaw-status">
+              <option value="hoju">호주</option>
+              <option value="male">남자자녀</option>
+              <option value="unmarried_daughter">미혼딸</option>
+              <option value="married_daughter">기혼딸</option>
+            </select>
+          </div>
+          ` : `<div></div>`}
+
+          <div>
+            <label>삭제</label>
+            <button type="button" class="btn-danger" style="margin-top:0;" onclick="removeDescNode(this)">삭제</button>
+          </div>
+        </div>
+
+        <div class="desc-death" style="display:none;">
+          <div><label>사망일자 입력</label></div>
+          <div class="desc-death-date-wrap" style="display:none;">
+            <input type="text" class="desc-death-date" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+          </div>
+        </div>
+
+        <div class="desc-spouse-toggle" style="display:none;">
+          <div><label>배우자 정보</label></div>
+          <div>
+            <select class="desc-spouse-exists" onchange="toggleNodeSpouse(this); autoFillDescSpouseName(this)">
+              <option value="no">없음</option>
+              <option value="yes">있음</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="desc-spouse-detail">
+          <div>
+            <label>배우자 성명</label>
+            <input type="text" class="desc-spouse-name" placeholder="배우자 성명">
+          </div>
+
+          <div>
+            <label>배우자 생년월일</label>
+            <input type="text" class="desc-spouse-birth" placeholder="YYYY-MM-DD" inputmode="numeric" maxlength="10" oninput="this.value=formatBirthInput(this.value)">
+          </div>
+
+          <div>
+            <label>배우자 생존 여부</label>
+            <select class="desc-spouse-alive">
+              <option value="yes">생존</option>
+              <option value="no">사망</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="desc-actions" style="display:none;">
+          ${depth < 4 ? `<button type="button" class="btn-sub" style="width:auto;" onclick="addChildDescendant(this)">자녀 추가</button>` : ''}
+        </div>
+
+        <div class="desc-children"></div>
+      `;
+
+      toggleDeathDate(wrapper.querySelector('.desc-alive'));
+      applyOldLawStatusDefault(wrapper, rootTypeLabel, branchType);
+      return wrapper;
+    }
+
+    function addChildDescendant(buttonEl) {
+      const parentNode = buttonEl.closest('.desc-item');
+      const childrenWrap = parentNode.querySelector(':scope > .desc-children');
+      const depth = parseInt(parentNode.dataset.depth, 10);
+      const nextDepth = depth + 1;
+      if (nextDepth > 4) return;
+
+      const rootType = parentNode.dataset.rootType || '자녀';
+      const isOldLaw = parentNode.dataset.oldlaw === 'yes';
+      const branchType = parentNode.dataset.branchType || 'current';
+
+      const child = createDescendantNode(nextDepth, rootType, isOldLaw, branchType);
+      childrenWrap.appendChild(child);
+      setDefaultNodeName(child);
+      applyOldLawStatusDefault(child, rootType, branchType);
+    }
+
+    function removeDescNode(buttonEl) {
+      const node = buttonEl.closest('.desc-item');
+      if (node) node.remove();
+    }
+
+    function getBranchRepresentativeDeathDate(branchType) {
+      if (branchType === 'hoju') return digitsOnly(document.getElementById('hojuDeathDate').value.trim());
+      return '';
+    }
+
+    function parseDescendantNode(node, orderRef, parentName = '', lineAnchorName = '', rootChildName = '', noteBaseName = '', noteDepthFromBase = 0) {
+      const name = node.querySelector('.desc-name').value.trim();
+      const birth = digitsOnly(node.querySelector('.desc-birth').value.trim());
+      const alive = node.querySelector('.desc-alive').value === 'yes';
+      const deathDate = digitsOnly(node.querySelector('.desc-death-date')?.value.trim() || '');
+      const spouseExists = node.querySelector('.desc-spouse-exists')?.value === 'yes';
+      const spouseName = node.querySelector('.desc-spouse-name')?.value.trim() || '';
+      const spouseBirth = digitsOnly(node.querySelector('.desc-spouse-birth')?.value.trim() || '');
+      const spouseAlive = node.querySelector('.desc-spouse-alive')?.value === 'yes';
+      const depth = parseInt(node.dataset.depth, 10);
+      const rootType = node.dataset.rootType || '자녀';
+      const isOldLaw = node.dataset.oldlaw === 'yes';
+      const branchType = node.dataset.branchType || 'current';
+      const oldLawStatus = node.querySelector('.desc-oldlaw-status')?.value || 'male';
+      const hojuName = document.getElementById('name_hoju').value.trim() || '호주상속인';
+
+      let resolvedLineAnchorName = lineAnchorName;
+      let resolvedRootChildName = rootChildName;
+      let resolvedNoteBaseName = noteBaseName;
+      let resolvedNoteDepthFromBase = noteDepthFromBase;
+      let resolvedParentName = parentName;
+
+      if (branchType === 'hoju') {
+        if (depth === 2) {
+          resolvedLineAnchorName = hojuName;
+          resolvedRootChildName = hojuName;
+          resolvedNoteBaseName = hojuName;
+          resolvedNoteDepthFromBase = 1;
+          resolvedParentName = hojuName;
+        } else {
+          resolvedLineAnchorName = parentName || hojuName;
+          if (!resolvedRootChildName) resolvedRootChildName = hojuName;
+          if (!resolvedNoteBaseName) resolvedNoteBaseName = parentName || hojuName;
+          resolvedNoteDepthFromBase = 1;
+          resolvedParentName = parentName || hojuName;
+        }
+      } else {
+        if (depth === 1 && name) {
+          resolvedRootChildName = name;
+          resolvedLineAnchorName = getDecedentName();
+          resolvedNoteBaseName = getDecedentName();
+          resolvedNoteDepthFromBase = 1;
+          resolvedParentName = getDecedentName();
+        } else if (depth >= 2) {
+          resolvedLineAnchorName = parentName || getDecedentName();
+          resolvedNoteBaseName = parentName || getDecedentName();
+          resolvedNoteDepthFromBase = 1;
+          resolvedParentName = parentName || getDecedentName();
+        } else {
+          if (!resolvedLineAnchorName) resolvedLineAnchorName = parentName || getDecedentName();
+        }
+      }
+
+      const childNodes = node.querySelector(':scope > .desc-children').children;
+      const descendants = [];
+
+      Array.from(childNodes).forEach(child => {
+        if (child.classList.contains('desc-item')) {
+          const parsed = parseDescendantNode(
+            child,
+            orderRef,
+            name,
+            name || resolvedLineAnchorName,
+            resolvedRootChildName,
+            name || getDecedentName(),
+            1
+          );
+          if (parsed) descendants.push(parsed);
+        }
+      });
+
+      const spouse = spouseExists ? {
+        exists: true,
+        name: spouseName,
+        birth: spouseBirth,
+        alive: spouseAlive
+      } : { exists: false, name: '', birth: '', alive: false };
+
+      const representativeDeathDate = isOldLaw ? getBranchRepresentativeDeathDate(branchType) : '';
+
+      if (!name) {
+        if (descendants.length > 0 || (spouseExists && spouseName)) {
+          return {
+            name: `(이름없음 ${depth === 1 ? getOldLawRootLabel(rootType) : getRelationLabelByDepth(depth)})`,
+            birth,
+            alive,
+            deathDate,
+            representativeDeathDate,
+            spouse,
+            descendants,
+            generationDepth: depth,
+            rootType,
+            branchType,
+            isOldLaw,
+            oldLawStatus,
+            parentName: resolvedParentName,
+            lineAnchorName: resolvedLineAnchorName,
+            rootChildName: resolvedRootChildName,
+            noteBaseName: resolvedNoteBaseName,
+            noteDepthFromBase: resolvedNoteDepthFromBase,
+            inputOrder: orderRef.value++
+          };
+        }
+        return null;
+      }
+
+      return {
+        name,
+        birth,
+        alive,
+        deathDate,
+        representativeDeathDate,
+        spouse,
+        descendants,
+        generationDepth: depth,
+        rootType,
+        branchType,
+        isOldLaw,
+        oldLawStatus,
+        parentName: resolvedParentName,
+        lineAnchorName: resolvedLineAnchorName,
+        rootChildName: resolvedRootChildName,
+        noteBaseName: resolvedNoteBaseName,
+        noteDepthFromBase: resolvedNoteDepthFromBase,
+        inputOrder: orderRef.value++
+      };
+    }
+
+    function getTreeRoots(containerId) {
+      const container = document.getElementById(containerId);
+      const roots = [];
+      const orderRef = { value: 0 };
+
+      Array.from(container.children).forEach(node => {
+        if (node.classList.contains('desc-item')) {
+          const parsed = parseDescendantNode(node, orderRef, '', '', '', '', 0);
+          if (parsed) roots.push(parsed);
+        }
+      });
+
+      return roots;
+    }
+
+    function formatBirthText(birth) {
+      if (!birth) return '-';
+      const digits = String(birth).replace(/[^0-9]/g, '');
+      if (digits.length === 8) return `${digits.slice(0, 4)}-${digits.slice(4, 6)}-${digits.slice(6, 8)}`;
+      return birth;
+    }
+
+    function gcd(a, b) {
+      a = Math.abs(a);
+      b = Math.abs(b);
+      while (b !== 0) {
+        const t = a % b;
+        a = b;
+        b = t;
+      }
+      return a || 1;
+    }
+
+    function lcm(a, b) {
+      return Math.abs(a * b) / gcd(a, b);
+    }
+
+    function simplifyFraction(n, d) {
+      if (d === 0) return { n: 0, d: 1 };
+      if (n === 0) return { n: 0, d: 1 };
+      const g = gcd(n, d);
+      return { n: n / g, d: d / g };
+    }
+
+    function formatWeight(value) {
+      if (value === null || value === undefined || value === '') return '-';
+      const num = Number(value);
+      if (!isFinite(num)) return '-';
+      if (Number.isInteger(num)) return num.toFixed(1);
+      return num.toFixed(8).replace(/\.?0+$/, '');
+    }
+
+    function normalizeWeightDisplay(value) {
+      const s = String(value).trim();
+
+      if (/^\d+(\.\d+)?$/.test(s)) {
+        return formatWeight(Number(s));
+      }
+
+      if (/^\d+(\.\d+)?\/\d+(\.\d+)?$/.test(s)) {
+        const [a, b] = s.split('/').map(Number);
+        if (b !== 0 && a === b) return '';
+        return `${formatWeight(a)}/${formatWeight(b)}`;
+      }
+
+      return s;
+    }
+
+    function buildLimitedWeightExpr(parts) {
+      const arr = (parts || []).slice(0, 2).map(v => normalizeWeightDisplay(v)).filter(v => {
+        const s = String(v || '').replace(/\s+/g, '');
+        return s && s !== '1/1';
+      });
+
+      if (arr.length === 0) return '-';
+      if (arr.length === 1) return arr[0];
+      return arr.join(' X ');
+    }
+
+    function formatWeightExpr(res) {
+      if (res.weightExprParts && res.weightExprParts.length > 0) {
+        const expr = buildLimitedWeightExpr(res.weightExprParts);
+        if (expr && expr !== '-') return expr;
+      }
+      if (res.displayWeightExpr) return normalizeWeightDisplay(res.displayWeightExpr) || '-';
+      if (res.weight !== undefined && res.weight !== null && res.weight !== '') return formatWeight(res.weight);
+      return '-';
+    }
+
+    function getPriorityGroup(res) {
+      if (res.type === 'spouse') return 1;
+      if (res.type === 'hoju') return 2;
+      if (res.type === 'child') return 3;
+      if (res.type === 'branch_spouse') return 4;
+      if (res.type === 'parent') return 5;
+      if (res.type === 'sibling') return 6;
+      return 9;
+    }
+
+    function getDisplaySortGroup(res) {
+      if (res.type === 'spouse') return 1;
+      if (res.type === 'parent') return 5;
+      if (res.type === 'sibling') return 6;
+      if (res.type === 'hoju' || res.type === 'child' || res.type === 'branch_spouse') return 3;
+      return 9;
+    }
+
+    function getBirthSortValue(birth) {
+      return birth && /^\d{8}$/.test(birth) ? birth : '99999999';
+    }
+
+    function getBranchSpouseNote(res, decedentName) {
+      const spouseName = res.lineAnchorName || res.name || '';
+      const parentName = res.parentName || res.noteBaseName || res.rootChildName || decedentName;
+
+      if (!parentName) return `${spouseName}의 배우자`;
+      return `${parentName}의 자녀 ${spouseName}의 배우자`;
+    }
+
+    function getNoteForResult(res) {
+      const decedentName = getDecedentName();
+      const depth = Number(res.generationDepth || 0);
+
+      if (res.type === 'branch_spouse') {
+        if (depth === 1) {
+          const personName = res.lineAnchorName || res.name || '';
+          return `${personName}의 배우자`;
+        }
+        return getBranchSpouseNote(res, decedentName);
+      }
+
+      if (res.type === 'spouse') {
+        return `${decedentName}의 배우자`;
+      }
+
+      if (res.type === 'parent') {
+        return `${decedentName}의 직계존속`;
+      }
+
+      if (res.type === 'sibling') {
+        return `${decedentName}의 형제자매`;
+      }
+
+      if (depth === 1) {
+        return `${decedentName}의 자녀`;
+      }
+
+      if (res.type === 'child' || res.type === 'hoju') {
+        const parentName = res.parentName || res.noteBaseName || res.rootChildName || decedentName;
+        return `${parentName}의 자녀`;
+      }
+
+      return `${decedentName}의 상속인`;
+    }
+
+    function pushResult(output, item) {
+      item.note = getNoteForResult(item);
+      output.push(item);
+    }
+
+    function distributeCurrentLawBranchMembers(members, numerator, denominator, output, orderRef, warnings, weightExprParts = []) {
+      if (!members || members.length === 0) return;
+      const cnt = members.length;
+      members.forEach(member => {
+        distributeByLawNode(
+          member,
+          numerator,
+          denominator * cnt,
+          output,
+          orderRef,
+          'law_current',
+          warnings,
+          [...weightExprParts, `1/${cnt}`]
+        );
+      });
+    }
+
+    function distributeCurrentLawNode(person, numerator, denominator, output, orderRef, warnings, weightExprParts = []) {
+      const depth = person.generationDepth;
+
+      if (person.alive) {
+        const reduced = simplifyFraction(numerator, denominator);
+        const statusType = person.oldLawStatus === 'hoju' ? 'hoju' : 'child';
+
+        pushResult(output, {
+          name: person.name,
+          birth: person.birth || '',
+          relationLabel: getRelationLabelByDepth(depth),
+          type: statusType,
+          displayWeightExpr: buildLimitedWeightExpr(weightExprParts),
+          weightExprParts: [...weightExprParts],
+          fractionNumerator: reduced.n,
+          fractionDenominator: reduced.d,
+          generationDepth: depth,
+          rootChildName: person.rootChildName || '',
+          lineAnchorName: person.lineAnchorName || '',
+          parentName: person.parentName || '',
+          branchType: person.branchType || '',
+          rootType: person.rootType || '',
+          familyOrder: person.familyOrder,
+          noteBaseName: person.noteBaseName || '',
+          noteDepthFromBase: person.noteDepthFromBase || 0,
+          subOrder: 0,
+          inputOrder: orderRef.value++
+        });
+        return;
+      }
+
+      const nextChildren = (person.descendants || []).filter(child => hasAnyEligibleInTree(child));
+      const spouseEligible = !!(person.spouse && person.spouse.exists && person.spouse.name && person.spouse.alive);
+
+      if (!spouseEligible && nextChildren.length === 0) return;
+
+      if (spouseEligible && nextChildren.length === 0) {
+        const reduced = simplifyFraction(numerator, denominator);
+        pushResult(output, {
+          name: person.spouse.name,
+          birth: person.spouse.birth || '',
+          relationLabel: `${getRelationLabelByDepth(depth)}의 배우자`,
+          type: 'branch_spouse',
+          displayWeightExpr: buildLimitedWeightExpr(weightExprParts),
+          weightExprParts: [...weightExprParts],
+          fractionNumerator: reduced.n,
+          fractionDenominator: reduced.d,
+          generationDepth: depth,
+          rootChildName: person.rootChildName || '',
+          lineAnchorName: person.name || person.lineAnchorName || '',
+          parentName: person.parentName || '',
+          branchType: person.branchType || '',
+          rootType: person.rootType || '',
+          familyOrder: person.familyOrder,
+          noteBaseName: person.noteBaseName || '',
+          noteDepthFromBase: person.noteDepthFromBase || 0,
+          subOrder: 1,
+          inputOrder: orderRef.value++
+        });
+        return;
+      }
+
+      if (!spouseEligible) {
+        distributeCurrentLawBranchMembers(nextChildren, numerator, denominator, output, orderRef, warnings, weightExprParts);
+        return;
+      }
+
+      const totalInner = 3 + nextChildren.length * 2;
+      const spouseFraction = simplifyFraction(numerator * 3, denominator * totalInner);
+
+      pushResult(output, {
+        name: person.spouse.name,
+        birth: person.spouse.birth || '',
+        relationLabel: `${getRelationLabelByDepth(depth)}의 배우자`,
+        type: 'branch_spouse',
+        displayWeightExpr: buildLimitedWeightExpr([...weightExprParts, `3/${totalInner}`]),
+        weightExprParts: [...weightExprParts, `3/${totalInner}`],
+        fractionNumerator: spouseFraction.n,
+        fractionDenominator: spouseFraction.d,
+        generationDepth: depth,
+        rootChildName: person.rootChildName || '',
+        lineAnchorName: person.name || person.lineAnchorName || '',
+        parentName: person.parentName || '',
+        branchType: person.branchType || '',
+        rootType: person.rootType || '',
+        familyOrder: person.familyOrder,
+        noteBaseName: person.noteBaseName || '',
+        noteDepthFromBase: person.noteDepthFromBase || 0,
+        subOrder: 1,
+        inputOrder: orderRef.value++
+      });
+
+      nextChildren.forEach(child => {
+        distributeByLawNode(
+          child,
+          numerator * 2,
+          denominator * totalInner,
+          output,
+          orderRef,
+          'law_current',
+          warnings,
+          [...weightExprParts, `2/${totalInner}`]
+        );
+      });
+    }
+
+    function getOldLawChildWeight(child, eraCode) {
+      if (eraCode === 'law_current') return 1.0;
+      const status = child.oldLawStatus || 'male';
+      if (status === 'hoju') return 1.5;
+      if (status === 'male') return 1.0;
+      if (status === 'unmarried_daughter') return 0.5;
+      if (status === 'married_daughter') return 0.25;
+      return 1.0;
+    }
+
+    function getEffectiveEraForNode(person, inheritedEra) {
+      const ownEra = getEraCodeByDateDigits(person.deathDate);
+      if (ownEra) return ownEra;
+
+      if (person.branchType === 'hoju') {
+        const repEra = getEraCodeByDateDigits(person.representativeDeathDate);
+        if (repEra) return repEra;
+        return 'law_current';
+      }
+
+      return inheritedEra;
+    }
+
+    function distributeOldLawNode(person, numerator, denominator, output, orderRef, inheritedEra, warnings, weightExprParts = []) {
+      const depth = person.generationDepth;
+      const effectiveEra = getEffectiveEraForNode(person, inheritedEra);
+
+      if (effectiveEra === 'law_current') {
+        distributeCurrentLawNode(person, numerator, denominator, output, orderRef, warnings, weightExprParts);
+        return;
+      }
+
+      if (person.alive) {
+        const reduced = simplifyFraction(numerator, denominator);
+        pushResult(output, {
+          name: person.name,
+          birth: person.birth || '',
+          relationLabel: getRelationLabelByDepth(depth),
+          type: person.oldLawStatus === 'hoju' ? 'hoju' : 'child',
+          displayWeightExpr: buildLimitedWeightExpr(weightExprParts),
+          weightExprParts: [...weightExprParts],
+          fractionNumerator: reduced.n,
+          fractionDenominator: reduced.d,
+          generationDepth: depth,
+          rootChildName: person.rootChildName || '',
+          lineAnchorName: person.lineAnchorName || '',
+          parentName: person.parentName || '',
+          branchType: person.branchType || '',
+          rootType: person.rootType || '',
+          familyOrder: person.familyOrder,
+          noteBaseName: person.noteBaseName || '',
+          noteDepthFromBase: person.noteDepthFromBase || 0,
+          subOrder: 0,
+          inputOrder: orderRef.value++
+        });
+        return;
+      }
+
+      const nextChildren = (person.descendants || []).filter(child => hasAnyEligibleInTree(child));
+      const spouseEligible = !!(person.spouse && person.spouse.exists && person.spouse.name && person.spouse.alive);
+
+      if (!spouseEligible && nextChildren.length === 0) return;
+
+      if (spouseEligible && nextChildren.length === 0) {
+        const reduced = simplifyFraction(numerator, denominator);
+        pushResult(output, {
+          name: person.spouse.name,
+          birth: person.spouse.birth || '',
+          relationLabel: `${getRelationLabelByDepth(depth)}의 배우자`,
+          type: 'branch_spouse',
+          displayWeightExpr: buildLimitedWeightExpr(weightExprParts),
+          weightExprParts: [...weightExprParts],
+          fractionNumerator: reduced.n,
+          fractionDenominator: reduced.d,
+          generationDepth: depth,
+          rootChildName: person.rootChildName || '',
+          lineAnchorName: person.name || person.lineAnchorName || '',
+          parentName: person.parentName || '',
+          branchType: person.branchType || '',
+          rootType: person.rootType || '',
+          familyOrder: person.familyOrder,
+          noteBaseName: person.noteBaseName || '',
+          noteDepthFromBase: person.noteDepthFromBase || 0,
+          subOrder: 1,
+          inputOrder: orderRef.value++
+        });
+        return;
+      }
+
+      const weightedChildren = nextChildren.map(child => ({
+        child,
+        weight: getOldLawChildWeight(child, effectiveEra)
+      }));
+
+      const childrenTotalWeight = weightedChildren.reduce((sum, item) => sum + item.weight, 0);
+      if (childrenTotalWeight <= 0) return;
+
+      if (!spouseEligible) {
+        const scaledTotal = Math.round(childrenTotalWeight * 4);
+
+        weightedChildren.forEach(item => {
+          const scaledNum = Math.round(item.weight * 4);
+          distributeByLawNode(
+            item.child,
+            numerator * scaledNum,
+            denominator * scaledTotal,
+            output,
+            orderRef,
+            effectiveEra,
+            warnings,
+            [...weightExprParts, `${item.weight}/${childrenTotalWeight}`]
+          );
+        });
+        return;
+      }
+
+      const spouseWeight = 1.0;
+      const totalWeight = spouseWeight + childrenTotalWeight;
+      const scaledTotal = Math.round(totalWeight * 4);
+      const scaledSpouse = Math.round(spouseWeight * 4);
+
+      const spouseFraction = simplifyFraction(
+        numerator * scaledSpouse,
+        denominator * scaledTotal
+      );
+
+      pushResult(output, {
+        name: person.spouse.name,
+        birth: person.spouse.birth || '',
+        relationLabel: `${getRelationLabelByDepth(depth)}의 배우자`,
+        type: 'branch_spouse',
+        displayWeightExpr: buildLimitedWeightExpr([...weightExprParts, `${spouseWeight}/${totalWeight}`]),
+        weightExprParts: [...weightExprParts, `${spouseWeight}/${totalWeight}`],
+        fractionNumerator: spouseFraction.n,
+        fractionDenominator: spouseFraction.d,
+        generationDepth: depth,
+        rootChildName: person.rootChildName || '',
+        lineAnchorName: person.name || person.lineAnchorName || '',
+        parentName: person.parentName || '',
+        branchType: person.branchType || '',
+        rootType: person.rootType || '',
+        familyOrder: person.familyOrder,
+        noteBaseName: person.noteBaseName || '',
+        noteDepthFromBase: person.noteDepthFromBase || 0,
+        subOrder: 1,
+        inputOrder: orderRef.value++
+      });
+
+      weightedChildren.forEach(item => {
+        const scaledNum = Math.round(item.weight * 4);
+        distributeByLawNode(
+          item.child,
+          numerator * scaledNum,
+          denominator * scaledTotal,
+          output,
+          orderRef,
+          effectiveEra,
+          warnings,
+          [...weightExprParts, `${item.weight}/${totalWeight}`]
+        );
+      });
+    }
+
+    function distributeByLawNode(person, numerator, denominator, output, orderRef, eraCode, warnings, weightExprParts = []) {
+      if (eraCode === 'law_current') {
+        distributeCurrentLawNode(person, numerator, denominator, output, orderRef, warnings, weightExprParts);
+      } else {
+        distributeOldLawNode(person, numerator, denominator, output, orderRef, eraCode, warnings, weightExprParts);
+      }
+    }
+
+    function assignFamilyOrderToTree(roots, baseStart = 0) {
+      let seq = baseStart;
+
+      function walk(person) {
+        person.familyOrder = seq++;
+        if (person.descendants && person.descendants.length > 0) {
+          person.descendants.forEach(child => walk(child));
+        }
+      }
+
+      roots.forEach(root => walk(root));
+      return seq;
+    }
+
+    function hasAnyEligibleInTree(person) {
+      if (!person) return false;
+      if (person.alive) return true;
+      if (person.spouse && person.spouse.exists && person.spouse.name && person.spouse.alive) return true;
+      if (!person.descendants || person.descendants.length === 0) return false;
+      return person.descendants.some(child => hasAnyEligibleInTree(child));
+    }
+
+    function shouldRenderTreeNode(person) {
+      if (!person) return false;
+      if (person.name && person.name.trim()) return true;
+      if (person.spouse && person.spouse.exists && person.spouse.name) return true;
+      if (person.descendants && person.descendants.some(child => shouldRenderTreeNode(child))) return true;
+      return false;
+    }
+
+    function sortResultsForDisplay(results) {
+      return results.sort((a, b) => {
+        const g = getDisplaySortGroup(a) - getDisplaySortGroup(b);
+        if (g !== 0) return g;
+
+        const aFam = a.familyOrder ?? 999999;
+        const bFam = b.familyOrder ?? 999999;
+        if (aFam !== bFam) return aFam - bFam;
+
+        const aSub = a.subOrder ?? 0;
+        const bSub = b.subOrder ?? 0;
+        if (aSub !== bSub) return aSub - bSub;
+
+        const rootA = a.rootChildName || a.name || '';
+        const rootB = b.rootChildName || b.name || '';
+        if (rootA < rootB) return -1;
+        if (rootA > rootB) return 1;
+
+        const aBirth = getBirthSortValue(a.birth);
+        const bBirth = getBirthSortValue(b.birth);
+        if (aBirth < bBirth) return -1;
+        if (aBirth > bBirth) return 1;
+
+        return (a.inputOrder || 0) - (b.inputOrder || 0);
+      });
+    }
+
+    function buildPriorityOrder(results, onlyFractional) {
+      return results
+        .map((r, i) => ({ r, i }))
+        .filter(item => !onlyFractional || item.r.hasFraction)
+        .sort((a, b) => {
+          const g = getPriorityGroup(a.r) - getPriorityGroup(b.r);
+          if (g !== 0) return g;
+
+          const aFam = a.r.familyOrder ?? 999999;
+          const bFam = b.r.familyOrder ?? 999999;
+          if (aFam !== bFam) return aFam - bFam;
+
+          const aSub = a.r.subOrder ?? 0;
+          const bSub = b.r.subOrder ?? 0;
+          if (aSub !== bSub) return aSub - bSub;
+
+          const aBirth = getBirthSortValue(a.r.birth);
+          const bBirth = getBirthSortValue(b.r.birth);
+          if (aBirth < bBirth) return -1;
+          if (aBirth > bBirth) return 1;
+
+          return (a.r.inputOrder || 0) - (b.r.inputOrder || 0);
+        })
+        .map(item => item.i);
+    }
+
+    function finalizeFractionsAndAmounts(results, totalW, totalAmount) {
+      if (!results || results.length === 0) return;
+
+      results.forEach(res => {
+        const reduced = simplifyFraction(res.fractionNumerator, res.fractionDenominator);
+        res.fractionNumerator = reduced.n;
+        res.fractionDenominator = reduced.d;
+      });
+
+      let commonDenominator = 1;
+      results.forEach(res => {
+        commonDenominator = lcm(commonDenominator, res.fractionDenominator);
+      });
+
+      results.forEach(res => {
+        res.rawNumerator = res.fractionNumerator * (commonDenominator / res.fractionDenominator);
+        res.rawDenominator = commonDenominator;
+        res.fraction = `${res.rawNumerator} / ${res.rawDenominator}`;
+
+        const exactAmount = (totalAmount * res.rawNumerator) / res.rawDenominator;
+        const floored = Math.floor(exactAmount);
+
+        res.exactAmount = exactAmount;
+        res.amount = floored;
+        res.hasFraction = !Number.isInteger(exactAmount);
+      });
+
+      let allocated = results.reduce((sum, r) => sum + r.amount, 0);
+      let diff = totalAmount - allocated;
+
+      if (diff > 0) {
+        const fractionalOrder = buildPriorityOrder(results, true);
+        const fallbackOrder = buildPriorityOrder(results, false);
+        const targetOrder = fractionalOrder.length > 0 ? fractionalOrder : fallbackOrder;
+
+        let idx = 0;
+        while (diff > 0 && targetOrder.length > 0) {
+          results[targetOrder[idx]].amount += 1;
+          diff -= 1;
+          idx = (idx + 1) % targetOrder.length;
+        }
+      }
+    }
+
+    function calculateCurrentLaw(y, totalAmount) {
+      const warnings = [];
+      const spouseRaw = getMainSpouse();
+      const spouse = spouseRaw && spouseRaw.alive ? spouseRaw : null;
+      const parents = getSimplePersons('parentsContainer', 'parent', 1.0);
+      const siblings = getSimplePersons('newSiblingsContainer', 'sibling', 1.0);
+      const descendantRoots = getTreeRoots('descendantsContainer').filter(root => hasAnyEligibleInTree(root));
+      assignFamilyOrderToTree(descendantRoots, 1000);
+
+      let results = [];
+      let totalW = 0;
+      let seq = 0;
+
+      if (descendantRoots.length > 0) {
+        totalW = (spouse ? 1.5 : 0) + descendantRoots.length * 1.0;
+        const branchDen = spouse ? (3 + descendantRoots.length * 2) : descendantRoots.length;
+
+        if (spouse) {
+          const spouseItem = {
+            name: spouse.name,
+            birth: spouse.birth || '',
+            relationLabel: '배우자',
+            type: 'spouse',
+            displayWeightExpr: '1.5',
+            weightExprParts: ['1.5'],
+            inputOrder: seq++,
+            fractionNumerator: 3,
+            fractionDenominator: branchDen,
+            generationDepth: 0,
+            rootChildName: '',
+            lineAnchorName: getDecedentName(),
+            parentName: getDecedentName(),
+            branchType: '',
+            rootType: '',
+            familyOrder: 1,
+            noteBaseName: '',
+            noteDepthFromBase: 0,
+            subOrder: 0
+          };
+          spouseItem.note = getNoteForResult(spouseItem);
+          results.push(spouseItem);
+        }
+
+        const orderRef = { value: 10000 };
+        const branchNum = spouse ? 2 : 1;
+
+        descendantRoots.forEach(root => {
+          distributeByLawNode(
+            root,
+            branchNum,
+            branchDen,
+            results,
+            orderRef,
+            'law_current',
+            warnings,
+            ['1.0']
+          );
+        });
+      } else if (parents.length > 0) {
+        totalW = (spouse ? 1.5 : 0) + parents.length * 1.0;
+        const scaledDen = Math.round(totalW * 2);
+
+        if (spouse) {
+          const item = {
+            name: spouse.name,
+            birth: spouse.birth || '',
+            relationLabel: '배우자',
+            type: 'spouse',
+            displayWeightExpr: '1.5',
+            weightExprParts: ['1.5'],
+            inputOrder: seq++,
+            fractionNumerator: 3,
+            fractionDenominator: scaledDen,
+            generationDepth: 0,
+            rootChildName: '',
+            lineAnchorName: getDecedentName(),
+            parentName: getDecedentName(),
+            branchType: '',
+            rootType: '',
+            familyOrder: 1,
+            noteBaseName: '',
+            noteDepthFromBase: 0,
+            subOrder: 0
+          };
+          item.note = getNoteForResult(item);
+          results.push(item);
+        }
+
+        parents.forEach((p, idx) => {
+          results.push({
+            ...p,
+            relationLabel: '직계존속',
+            type: 'parent',
+            displayWeightExpr: '1.0',
+            weightExprParts: ['1.0'],
+            inputOrder: seq + idx,
+            fractionNumerator: 2,
+            fractionDenominator: scaledDen,
+            generationDepth: 0,
+            rootChildName: '',
+            lineAnchorName: getDecedentName(),
+            parentName: getDecedentName(),
+            branchType: '',
+            rootType: '',
+            familyOrder: 500 + idx,
+            noteBaseName: '',
+            noteDepthFromBase: 0,
+            subOrder: 0,
+            note: `${getDecedentName()}의 직계존속`
+          });
+        });
+      } else if (spouse) {
+        totalW = 1.0;
+        const item = {
+          name: spouse.name,
+          birth: spouse.birth || '',
+          relationLabel: '배우자',
+          type: 'spouse',
+          displayWeightExpr: '1.0',
+          weightExprParts: ['1.0'],
+          inputOrder: seq++,
+          fractionNumerator: 1,
+          fractionDenominator: 1,
+          generationDepth: 0,
+          rootChildName: '',
+          lineAnchorName: getDecedentName(),
+          parentName: getDecedentName(),
+          branchType: '',
+          rootType: '',
+          familyOrder: 1,
+          noteBaseName: '',
+          noteDepthFromBase: 0,
+          subOrder: 0
+        };
+        item.note = getNoteForResult(item);
+        results.push(item);
+      } else if (siblings.length > 0) {
+        totalW = siblings.length;
+        siblings.forEach((p, idx) => {
+          results.push({
+            ...p,
+            relationLabel: '형제자매',
+            type: 'sibling',
+            displayWeightExpr: '1.0',
+            weightExprParts: ['1.0'],
+            inputOrder: seq + idx,
+            fractionNumerator: 1,
+            fractionDenominator: siblings.length,
+            generationDepth: 0,
+            rootChildName: '',
+            lineAnchorName: getDecedentName(),
+            parentName: getDecedentName(),
+            branchType: '',
+            rootType: '',
+            familyOrder: 800 + idx,
+            noteBaseName: '',
+            noteDepthFromBase: 0,
+            subOrder: 0,
+            note: `${getDecedentName()}의 형제자매`
+          });
+        });
+      } else {
+        alert('상속인 이름을 하나 이상 입력해주세요.');
+        return null;
+      }
+
+      finalizeFractionsAndAmounts(results, totalW, totalAmount);
+      return { results: sortResultsForDisplay(results), totalW, lawDesc: '', warnings };
+    }
+
+    function calculateOldLaw(y, era, totalAmount) {
+      const warnings = [];
+      const spouseRaw = getMainSpouse();
+      const spouse = spouseRaw && spouseRaw.alive ? spouseRaw : null;
+      const hojuType = document.getElementById('hasHojuHeir').value;
+      const hojuName = document.getElementById('name_hoju').value.trim() || '장남';
+      const hojuBirth = digitsOnly(document.getElementById('hojuBirth').value.trim());
+
+      const hojuRoots = getTreeRoots('oldHojuTree').filter(root => hasAnyEligibleInTree(root));
+      const sonsRoots = getTreeRoots('oldSonsTree').filter(root => hasAnyEligibleInTree(root));
+      const unmRoots = getTreeRoots('oldUnmDaughtersTree').filter(root => hasAnyEligibleInTree(root));
+      const marRoots = getTreeRoots('oldMarDaughtersTree').filter(root => hasAnyEligibleInTree(root));
+      const siblings = getSimplePersons('oldSiblingsContainer', 'sibling', 1.0);
+
+      let familySeed = 2000;
+      familySeed = assignFamilyOrderToTree(hojuRoots, familySeed);
+      familySeed = assignFamilyOrderToTree(sonsRoots, familySeed);
+      familySeed = assignFamilyOrderToTree(unmRoots, familySeed);
+      familySeed = assignFamilyOrderToTree(marRoots, familySeed);
+
+      let results = [];
+      let totalW = 0;
+      let seq = 0;
+      let topBranches = [];
+
+      if (hojuType === 'alive') {
+        topBranches.push({
+          kind: 'direct',
+          weight: 1.5,
+          name: hojuName,
+          birth: hojuBirth,
+          relationLabel: '호주상속인',
+          type: 'hoju',
+          familyOrder: 1999
+        });
+      }
+
+      if (hojuType === 'alive_spouse' && spouse) {
+        topBranches.push({
+          kind: 'direct',
+          weight: 1.5,
+          name: spouse.name,
+          birth: spouse.birth || '',
+          relationLabel: '배우자 겸 호주상속인',
+          type: 'spouse',
+          familyOrder: 1
+        });
+      } else if (spouse) {
+        topBranches.push({
+          kind: 'direct',
+          weight: 1.0,
+          name: spouse.name,
+          birth: spouse.birth || '',
+          relationLabel: '배우자',
+          type: 'spouse',
+          familyOrder: 1
+        });
+      }
+
+      if (hojuType === 'dead_branch') {
+        const hojuDeathDate = digitsOnly(document.getElementById('hojuDeathDate').value.trim());
+        const hojuSpouseExists = document.getElementById('hojuSpouseExists').value === 'yes';
+        const hojuSpouseName = document.getElementById('hojuSpouseName').value.trim();
+        const hojuSpouseBirth = digitsOnly(document.getElementById('hojuSpouseBirth').value.trim());
+        const hojuSpouseAlive = document.getElementById('hojuSpouseAlive').value === 'yes';
+
+        const hojuVirtualBranch = {
+          name: hojuName,
+          birth: hojuBirth,
+          alive: false,
+          deathDate: hojuDeathDate,
+          representativeDeathDate: hojuDeathDate,
+          spouse: hojuSpouseExists ? {
+            exists: true,
+            name: hojuSpouseName,
+            birth: hojuSpouseBirth,
+            alive: hojuSpouseAlive
+          } : {
+            exists: false,
+            name: '',
+            birth: '',
+            alive: false
+          },
+          descendants: hojuRoots,
+          generationDepth: 1,
+          rootType: '호주상속인',
+          branchType: 'hoju',
+          isOldLaw: true,
+          oldLawStatus: 'hoju',
+          parentName: getDecedentName(),
+          lineAnchorName: getDecedentName(),
+          rootChildName: hojuName,
+          familyOrder: 1999,
+          noteBaseName: getDecedentName(),
+          noteDepthFromBase: 1,
+          inputOrder: 5000
+        };
+
+        if (hasAnyEligibleInTree(hojuVirtualBranch)) {
+          topBranches.push({
+            kind: 'virtual_hoju_branch',
+            weight: 1.5,
+            person: hojuVirtualBranch,
+            inheritedEra: hojuDeathDate ? (getEraCodeByDateDigits(hojuDeathDate) || 'law_current') : 'law_current'
+          });
+        }
+      }
+
+      sonsRoots.forEach(root => {
+        topBranches.push({
+          kind: 'branch',
+          weight: 1.0,
+          roots: [root],
+          inheritedEra: era
+        });
+      });
+
+      unmRoots.forEach(root => {
+        topBranches.push({
+          kind: 'branch',
+          weight: 0.5,
+          roots: [root],
+          inheritedEra: era
+        });
+      });
+
+      marRoots.forEach(root => {
+        topBranches.push({
+          kind: 'branch',
+          weight: 0.25,
+          roots: [root],
+          inheritedEra: era
+        });
+      });
+
+      totalW = topBranches.reduce((sum, b) => sum + b.weight, 0);
+
+      if (totalW > 0) {
+        const totalScaledDen = Math.round(totalW * 4);
+        const orderRef = { value: 10000 };
+
+        topBranches.forEach(branch => {
+          const branchScaledNum = Math.round(branch.weight * 4);
+
+          if (branch.kind === 'direct') {
+            const item = {
+              name: branch.name,
+              birth: branch.birth || '',
+              relationLabel: branch.relationLabel,
+              type: branch.type,
+              displayWeightExpr: branch.weight === 1.5 ? '1.5' : '1.0',
+              weightExprParts: [branch.weight === 1.5 ? '1.5' : '1.0'],
+              inputOrder: seq++,
+              fractionNumerator: branchScaledNum,
+              fractionDenominator: totalScaledDen,
+              generationDepth: branch.type === 'hoju' ? 1 : 0,
+              rootChildName: branch.name,
+              lineAnchorName: getDecedentName(),
+              parentName: getDecedentName(),
+              branchType: '',
+              rootType: '',
+              familyOrder: branch.familyOrder || 1,
+              noteBaseName: getDecedentName(),
+              noteDepthFromBase: 1,
+              subOrder: 0
+            };
+            item.note = getNoteForResult(item);
+            results.push(item);
+          } else if (branch.kind === 'virtual_hoju_branch') {
+            distributeByLawNode(
+              branch.person,
+              branchScaledNum,
+              totalScaledDen,
+              results,
+              orderRef,
+              branch.inheritedEra,
+              warnings,
+              ['1.5']
+            );
+          } else if (branch.kind === 'branch') {
+            const eligibleRoots = branch.roots.filter(r => hasAnyEligibleInTree(r));
+            if (eligibleRoots.length === 0) return;
+
+            if (eligibleRoots.length === 1) {
+              distributeByLawNode(
+                eligibleRoots[0],
+                branchScaledNum,
+                totalScaledDen,
+                results,
+                orderRef,
+                branch.inheritedEra,
+                warnings,
+                [String(branch.weight)]
+              );
+            } else {
+              const internalWeights = eligibleRoots.map(root => ({
+                root,
+                weight: getOldLawChildWeight(root, branch.inheritedEra)
+              }));
+
+              const internalTotal = internalWeights.reduce((sum, item) => sum + item.weight, 0);
+              const internalScaledTotal = Math.round(internalTotal * 4);
+
+              internalWeights.forEach(item => {
+                const internalScaledNum = Math.round(item.weight * 4);
+
+                distributeByLawNode(
+                  item.root,
+                  branchScaledNum * internalScaledNum,
+                  totalScaledDen * internalScaledTotal,
+                  results,
+                  orderRef,
+                  branch.inheritedEra,
+                  warnings,
+                  [String(branch.weight), `${item.weight}/${internalTotal}`]
+                );
+              });
+            }
+          }
+        });
+      } else if (siblings.length > 0) {
+        totalW = siblings.length;
+
+        siblings.forEach((p, idx) => {
+          results.push({
+            ...p,
+            relationLabel: '형제자매',
+            type: 'sibling',
+            displayWeightExpr: '1.0',
+            weightExprParts: ['1.0'],
+            inputOrder: seq + idx,
+            fractionNumerator: 1,
+            fractionDenominator: siblings.length,
+            generationDepth: 0,
+            rootChildName: '',
+            lineAnchorName: getDecedentName(),
+            parentName: getDecedentName(),
+            branchType: '',
+            rootType: '',
+            familyOrder: 3000 + idx,
+            noteBaseName: '',
+            noteDepthFromBase: 0,
+            subOrder: 0,
+            note: `${getDecedentName()}의 형제자매`
+          });
+        });
+      } else {
+        alert('상속인 이름을 하나 이상 입력해주세요.');
+        return null;
+      }
+
+      finalizeFractionsAndAmounts(results, totalW, totalAmount);
+      return { results: sortResultsForDisplay(results), totalW, lawDesc: '', warnings };
+    }
+
+    function calculateInheritance() {
+      const y = parseInt(document.getElementById('deathYear').value) || 0;
+      const totalAmount = getAmountNumber();
+
+      if (y === 0 || totalAmount < 0) {
+        alert('사망일자와 재산 금액을 올바르게 입력해주세요.');
+        return;
+      }
+
+      latestDecedentInfo = getDecedentInfo();
+
+      const era = getEraCode(
+        parseInt(document.getElementById('deathYear').value) || 0,
+        parseInt(document.getElementById('deathMonth').value) || 1,
+        parseInt(document.getElementById('deathDay').value) || 1
+      );
+
+      let calculated = null;
+      if (era === 'law_1960' || era === 'law_1979') calculated = calculateOldLaw(y, era, totalAmount);
+      else calculated = calculateCurrentLaw(y, totalAmount);
+
+      if (!calculated) return;
+
+      latestResults = calculated.results.map(r => ({ ...r }));
+      latestTotalWeight = calculated.totalW;
+      latestWarnings = calculated.warnings || [];
+
+      renderResults(calculated.results, calculated.totalW, calculated.lawDesc, latestWarnings);
+
+      document.getElementById('familyTreePanel').classList.add('hidden');
+      document.getElementById('familyTreeCanvas').innerHTML = '';
+      document.getElementById('familyTreeFitArea').style.transform = 'scale(1)';
+      document.getElementById('familyTreeFitArea').style.height = 'auto';
+    }
+
+    function renderDecedentSummary() {
+      const box = document.getElementById('decedentSummary');
+
+      if (!latestDecedentInfo) {
+        box.innerHTML = '';
+        return;
+      }
+
+      box.innerHTML = `
+        <b>피상속인 성명:</b> ${escapeHTML(latestDecedentInfo.name)}<br>
+        <b>피상속인 생년월일:</b> ${escapeHTML(formatBirthText(latestDecedentInfo.birth))}<br>
+        <b>피상속인 사망일자:</b> ${escapeHTML(formatBirthText(latestDecedentInfo.death))}
+      `;
+    }
+
+    function renderResults(results, totalW, lawDesc, warnings) {
+      const tbody = document.getElementById('resultTableBody');
+      const mobileCards = document.getElementById('mobileResultCards');
+      const warningBox = document.getElementById('calculationWarnings');
+
+      tbody.innerHTML = '';
+      mobileCards.innerHTML = '';
+
+      renderDecedentSummary();
+
+      if (warnings && warnings.length > 0) {
+        warningBox.style.display = 'block';
+        warningBox.innerHTML = warnings.map(w => `- ${escapeHTML(w)}`).join('<br>');
+      } else {
+        warningBox.style.display = 'none';
+        warningBox.innerHTML = '';
+      }
+
+      const displayResults = sortResultsForDisplay([...results]);
+      let totalCalculatedAmount = 0;
+
+      displayResults.forEach(res => {
+        const birthText = formatBirthText(res.birth);
+
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><b>${escapeHTML(res.name)}</b></td>
+          <td>${escapeHTML(birthText)}</td>
+          <td>${escapeHTML(res.relationLabel || '-')}</td>
+          <td>${escapeHTML(formatWeightExpr(res))}</td>
+          <td>${escapeHTML(res.fraction)}</td>
+          <td>${res.amount.toLocaleString()} 원</td>
+          <td>${escapeHTML(res.note || '')}</td>
+        `;
+        tbody.appendChild(tr);
+
+        const card = document.createElement('div');
+        card.className = 'result-card';
+        card.innerHTML = `
+          <div class="result-card-name">${escapeHTML(res.name)}</div>
+          <div class="result-card-row"><div class="result-card-label">생년월일</div><div class="result-card-value">${escapeHTML(birthText)}</div></div>
+          <div class="result-card-row"><div class="result-card-label">피상속인과의 관계</div><div class="result-card-value">${escapeHTML(res.relationLabel || '-')}</div></div>
+          <div class="result-card-row"><div class="result-card-label">민법상 지분</div><div class="result-card-value">${escapeHTML(formatWeightExpr(res))}</div></div>
+          <div class="result-card-row"><div class="result-card-label">상속 지분 분수</div><div class="result-card-value">${escapeHTML(res.fraction)}</div></div>
+          <div class="result-card-row"><div class="result-card-label">산출 상속 금액</div><div class="result-card-value">${res.amount.toLocaleString()} 원</div></div>
+          <div class="result-card-row"><div class="result-card-label">비고</div><div class="result-card-value">${escapeHTML(res.note || '')}</div></div>
+        `;
+        mobileCards.appendChild(card);
+
+        totalCalculatedAmount += res.amount;
+      });
+
+      const trTotal = document.createElement('tr');
+      trTotal.className = 'total-row';
+      trTotal.innerHTML = `
+        <td><b>[ 총 합계 ]</b></td>
+        <td>-</td>
+        <td>-</td>
+        <td>${formatWeight(totalW)}</td>
+        <td>1 / 1</td>
+        <td>${totalCalculatedAmount.toLocaleString()} 원</td>
+        <td>-</td>
+      `;
+      tbody.appendChild(trTotal);
+
+      const totalCard = document.createElement('div');
+      totalCard.className = 'result-card total';
+      totalCard.innerHTML = `
+        <div class="result-card-name">[ 총 합계 ]</div>
+        <div class="result-card-row"><div class="result-card-label">민법상 지분 합계</div><div class="result-card-value">${formatWeight(totalW)}</div></div>
+        <div class="result-card-row"><div class="result-card-label">분수 합계</div><div class="result-card-value">1 / 1</div></div>
+        <div class="result-card-row"><div class="result-card-label">금액 합계</div><div class="result-card-value">${totalCalculatedAmount.toLocaleString()} 원</div></div>
+      `;
+      mobileCards.appendChild(totalCard);
+
+      document.getElementById('appliedLawInfo').innerText = '';
+      document.getElementById('lawNote').innerText =
+        "※ 총액을 원단위로 배분할 때 정수로 정확하게 떨어지는 금액은 그대로 확정하고, 잔여 원단위 발생액은 소수점이 발생한 상속인 중 배우자 → 호주 → 직계비속 순으로 배분하고, 같은 순위에서는 생년월일 빠른 순으로 배분합니다.";
+      document.getElementById('resultContainer').style.display = 'block';
+    }
+
+    function getTreeGenerationClass(depth) {
+      if (depth === 1) return 'gen-1';
+      if (depth === 2) return 'gen-2';
+      if (depth === 3) return 'gen-3';
+      if (depth >= 4) return 'gen-4';
+      return 'gen-1';
+    }
+
+    function parseFractionTextRaw(fracText) {
+      if (!fracText || !String(fracText).includes('/')) return { n: 0, d: 1 };
+      const parts = String(fracText).split('/').map(v => parseInt(v.trim(), 10));
+      return {
+        n: isNaN(parts[0]) ? 0 : parts[0],
+        d: isNaN(parts[1]) || parts[1] === 0 ? 1 : parts[1]
+      };
+    }
+
+    function addFractionsKeepCommonDisplay(list) {
+      if (!list || list.length === 0) return {
+        reduced: { n: 0, d: 1 },
+        display: { n: 0, d: 1 }
+      };
+
+      let commonDen = 1;
+      list.forEach(f => {
+        commonDen = lcm(commonDen, f.d);
+      });
+
+      let sumNum = 0;
+      list.forEach(f => {
+        sumNum += f.n * (commonDen / f.d);
+      });
+
+      return {
+        reduced: simplifyFraction(sumNum, commonDen),
+        display: { n: sumNum, d: commonDen }
+      };
+    }
+
+    function sumNodeInheritance(person) {
+      if (!person) {
+        return {
+          amount: 0,
+          fracReduced: { n: 0, d: 1 },
+          fracDisplay: { n: 0, d: 1 }
+        };
+      }
+
+      if (person.alive) {
+        const rows = latestResults.filter(r => r.name === person.name);
+        const fracs = [];
+        let amount = 0;
+
+        rows.forEach(r => {
+          amount += Number(r.amount) || 0;
+          fracs.push(parseFractionTextRaw(r.fraction));
+        });
+
+        const sum = addFractionsKeepCommonDisplay(fracs);
+
+        return {
+          amount,
+          fracReduced: sum.reduced,
+          fracDisplay: sum.display
+        };
+      }
+
+      let amount = 0;
+      const collected = [];
+
+      if (person.spouse && person.spouse.exists && person.spouse.name && person.spouse.alive) {
+        const spouseRows = latestResults.filter(r => r.name === person.spouse.name);
+        spouseRows.forEach(r => {
+          amount += Number(r.amount) || 0;
+          collected.push(parseFractionTextRaw(r.fraction));
+        });
+      }
+
+      (person.descendants || []).forEach(child => {
+        const sub = sumNodeInheritance(child);
+        amount += sub.amount;
+        if (sub.fracDisplay.n > 0) {
+          collected.push(sub.fracDisplay);
+        }
+      });
+
+      const sum = addFractionsKeepCommonDisplay(collected);
+
+      return {
+        amount,
+        fracReduced: sum.reduced,
+        fracDisplay: sum.display
+      };
+    }
+
+    function findResultByNameAndRelation(name, relationKeywords = []) {
+      const arr = latestResults.filter(r => r.name === name);
+      if (arr.length === 0) return null;
+
+      for (const keyword of relationKeywords) {
+        const found = arr.find(r => (r.relationLabel || '').includes(keyword));
+        if (found) return found;
+      }
+      return arr[0] || null;
+    }
+
+    function shouldHideShareInfo(fractionText, amount) {
+      const frac = String(fractionText || '').replace(/\s+/g, '');
+      const amt = Number(amount || 0);
+
+      if (amt <= 0) return true;
+      if (!frac) return true;
+      if (frac === '0/1' || frac === '0/0' || frac === '0') return true;
+
+      const parsed = parseFractionTextRaw(frac);
+      if ((parsed.n || 0) <= 0) return true;
+
+      return false;
+    }
+
+    function getShareHtml(resultItem, isDead = false, deadSummary = null, showForDead = true) {
+      if (isDead) {
+        if (!showForDead) return '';
+        if (!deadSummary) return '';
+
+        const deadFraction = `${deadSummary.fracDisplay.n} / ${deadSummary.fracDisplay.d}`;
+        const deadAmount = Number(deadSummary.amount || 0);
+
+        if (shouldHideShareInfo(deadFraction, deadAmount)) return '';
+
+        return `
+          <div class="tree-share">
+            상속지분: ${escapeHTML(deadFraction)}<br>
+            상속금액: ${deadAmount.toLocaleString()} 원
+          </div>
+        `;
+      }
+
+      if (!resultItem) return '';
+
+      const liveFraction = resultItem.fraction || '-';
+      const liveAmount = Number(resultItem.amount || 0);
+
+      if (shouldHideShareInfo(liveFraction, liveAmount)) return '';
+
+      return `
+        <div class="tree-share">
+          상속지분: ${escapeHTML(liveFraction)}<br>
+          상속금액: ${liveAmount.toLocaleString()} 원
+        </div>
+      `;
+    }
+
+    function createTreeCard(role, name, metaLines, className = 'simple', badge = '', resultItem = null, isDead = false, deadSummary = null, showForDead = true) {
+      const cleanLines = (metaLines || []).filter(v => v && v !== '생년월일: -');
+      const deadClass = isDead ? 'dead' : '';
+
+      return `
+        <div class="tree-card ${className} ${deadClass}">
+          <div class="tree-role">${escapeHTML(role)}</div>
+          <div class="tree-name">${escapeHTML(name || '-')}</div>
+          ${cleanLines.length > 0 ? `<div class="tree-meta">${cleanLines.map(v => escapeHTML(v)).join('<br>')}</div>` : ''}
+          ${badge ? `<div class="tree-badge">${escapeHTML(badge)}</div>` : ''}
+          ${getShareHtml(resultItem, isDead, deadSummary, showForDead)}
+        </div>
+      `;
+    }
+
+    function createTreePair(primaryHtml, spouseHtml = '') {
+      if (!spouseHtml) return primaryHtml;
+
+      return `
+        <div class="tree-person-pair">
+          <div class="tree-card-wrap primary">${primaryHtml}</div>
+          <div class="tree-card-wrap spouse">${spouseHtml}</div>
+        </div>
+      `;
+    }
+
+    function sortTreePersons(persons) {
+      return [...persons].sort((a, b) => {
+        const aw = (a.familyOrder ?? 999999);
+        const bw = (b.familyOrder ?? 999999);
+        if (aw !== bw) return aw - bw;
+
+        const ab = getBirthSortValue(a.birth);
+        const bb = getBirthSortValue(b.birth);
+        if (ab < bb) return -1;
+        if (ab > bb) return 1;
+
+        return (a.inputOrder || 0) - (b.inputOrder || 0);
+      });
+    }
+
+    function getTreeRoleLabel(person, isOldLaw) {
+      if (isOldLaw && person.branchType === 'hoju' && person.generationDepth === 1) {
+        return '호주상속인(자녀)';
+      }
+      if (isOldLaw && person.branchType === 'hoju' && person.generationDepth >= 2) {
+        return getRelationLabelByDepth(person.generationDepth);
+      }
+      return getRelationLabelByDepth(person.generationDepth);
+    }
+
+    function getSpouseCardClass(mode = 'main') {
+      if (mode === 'branch') return 'branch-spouse';
+      return 'spouse-main';
+    }
+
+    function getBranchSpouseTreeClass(person, isOldLaw) {
+      if (isOldLaw && person.branchType === 'hoju' && person.generationDepth === 1) {
+        return 'gen-1';
+      }
+      return 'branch-spouse';
+    }
+
+    function renderTreeBranch(person, isOldLaw) {
+      const role = getTreeRoleLabel(person, isOldLaw);
+      const meta = [
+        `생년월일: ${formatBirthText(person.birth)}`,
+        `상태: ${person.alive ? '생존' : '사망'}`
+      ];
+
+      if (person.deathDate) meta.push(`사망일자: ${formatBirthText(person.deathDate)}`);
+
+      let badge = '';
+      if (isOldLaw && person.oldLawStatus) {
+        const map = {
+          hoju: '호주',
+          male: '남자자녀',
+          unmarried_daughter: '미혼딸',
+          married_daughter: '기혼딸'
+        };
+        badge = map[person.oldLawStatus] || person.oldLawStatus;
+      }
+
+      const resultItem = person.name ? findResultByNameAndRelation(person.name, [
+        role,
+        '호주상속인',
+        '배우자'
+      ]) : null;
+
+      const deadSummary = person.alive ? null : sumNodeInheritance(person);
+
+      const primaryHtml = createTreeCard(
+        role,
+        person.name || '(이름없음)',
+        meta,
+        `${getTreeGenerationClass(person.generationDepth)}`,
+        badge,
+        resultItem,
+        !person.alive,
+        deadSummary,
+        true
+      );
+
+      let spouseHtml = '';
+      if (person.spouse && person.spouse.exists && person.spouse.name) {
+        let spouseRelation = `${role}의 배우자`;
+        if (isOldLaw && person.branchType === 'hoju' && person.generationDepth === 1) {
+          spouseRelation = '호주상속인(자녀)의 배우자';
+        }
+
+        const spouseResult = person.spouse.alive ? findResultByNameAndRelation(person.spouse.name, ['배우자']) : null;
+        spouseHtml = createTreeCard(
+          spouseRelation,
+          person.spouse.name,
+          [
+            `생년월일: ${formatBirthText(person.spouse.birth)}`,
+            `상태: ${person.spouse.alive ? '생존' : '사망'}`
+          ],
+          getBranchSpouseTreeClass(person, isOldLaw),
+          '',
+          spouseResult,
+          !person.spouse.alive,
+          null,
+          person.spouse.alive
+        );
+      }
+
+      let html = createTreePair(primaryHtml, spouseHtml);
+
+      const nested = [];
+      if (person.descendants && person.descendants.length > 0) {
+        const sortedDesc = sortTreePersons(person.descendants);
+        sortedDesc.forEach(child => {
+          if (shouldRenderTreeNode(child)) nested.push(renderTreeBranch(child, isOldLaw));
+        });
+      }
+
+      if (nested.length > 0) {
+        html += `<div class="tree-branch-children"><ul>`;
+        nested.forEach(n => {
+          html += `<li>${n}</li>`;
+        });
+        html += `</ul></div>`;
+      }
+
+      return html;
+    }
+
+    function buildDeadHojuBranchHtml() {
+      const hojuName = document.getElementById('name_hoju').value.trim() || '장남';
+      const hojuBirth = digitsOnly(document.getElementById('hojuBirth').value.trim());
+      const hojuDeathDate = digitsOnly(document.getElementById('hojuDeathDate').value.trim());
+      const hojuSpouseExists = document.getElementById('hojuSpouseExists').value === 'yes';
+      const hojuSpouseName = document.getElementById('hojuSpouseName').value.trim();
+      const hojuSpouseBirth = digitsOnly(document.getElementById('hojuSpouseBirth').value.trim());
+      const hojuSpouseAlive = document.getElementById('hojuSpouseAlive').value === 'yes';
+      const hojuChildrenRoots = sortTreePersons(getTreeRoots('oldHojuTree')).filter(root => shouldRenderTreeNode(root));
+      const hojuChildren = hojuChildrenRoots.map(root => renderTreeBranch(root, true));
+
+      let amount = 0;
+      const fracList = [];
+
+      if (hojuSpouseExists && hojuSpouseName && hojuSpouseAlive) {
+        const spouseRows = latestResults.filter(r => r.name === hojuSpouseName);
+        spouseRows.forEach(r => {
+          amount += Number(r.amount) || 0;
+          fracList.push(parseFractionTextRaw(r.fraction));
+        });
+      }
+
+      hojuChildrenRoots.forEach(root => {
+        const sub = sumNodeInheritance(root);
+        amount += sub.amount;
+        if (sub.fracDisplay.n > 0) fracList.push(sub.fracDisplay);
+      });
+
+      const deadHojuSummaryCalc = addFractionsKeepCommonDisplay(fracList);
+      const deadHojuSummary = { amount, fracDisplay: deadHojuSummaryCalc.display };
+
+      const primaryHtml = createTreeCard(
+        '호주상속인(자녀)',
+        hojuName,
+        [
+          `생년월일: ${formatBirthText(hojuBirth)}`,
+          `상태: 사망`,
+          hojuDeathDate ? `사망일자: ${formatBirthText(hojuDeathDate)}` : ''
+        ],
+        `gen-1`,
+        '호주',
+        null,
+        true,
+        deadHojuSummary,
+        true
+      );
+
+      let spouseHtml = '';
+      if (hojuSpouseExists && hojuSpouseName) {
+        const spouseResult = hojuSpouseAlive ? findResultByNameAndRelation(hojuSpouseName, ['배우자']) : null;
+        spouseHtml = createTreeCard(
+          '호주상속인(자녀)의 배우자',
+          hojuSpouseName,
+          [
+            `생년월일: ${formatBirthText(hojuSpouseBirth)}`,
+            `상태: ${hojuSpouseAlive ? '생존' : '사망'}`
+          ],
+          'gen-1',
+          '',
+          spouseResult,
+          !hojuSpouseAlive,
+          null,
+          hojuSpouseAlive
+        );
+      }
+
+      let hojuBranchHtml = createTreePair(primaryHtml, spouseHtml);
+
+      if (hojuChildren.length > 0) {
+        hojuBranchHtml += `<div class="tree-branch-children"><ul>`;
+        hojuChildren.forEach(item => {
+          hojuBranchHtml += `<li>${item}</li>`;
+        });
+        hojuBranchHtml += `</ul></div>`;
+      }
+
+      return hojuBranchHtml;
+    }
+
+    function buildTreeHTMLFixed() {
+      const decedentName = getDecedentName();
+      const decedentBirth = digitsOnly(document.getElementById('decedentBirth').value.trim());
+      const deathText = formatBirthText(
+        `${String(document.getElementById('deathYear').value || '').padStart(4, '0')}${String(document.getElementById('deathMonth').value || '').padStart(2, '0')}${String(document.getElementById('deathDay').value || '').padStart(2, '0')}`
+      );
+      const spouse = getMainSpouse();
+      const currentEra = getCurrentEraCode();
+      const isOldLawMode = currentEra === 'law_1960' || currentEra === 'law_1979';
+
+      let html = `<div class="org-tree"><ul><li>`;
+      html += `<div class="tree-top-pair">`;
+
+      html += `<div class="tree-top-card">`;
+      html += createTreeCard(
+        '피상속인',
+        decedentName,
+        [
+          `생년월일: ${formatBirthText(decedentBirth)}`,
+          `사망일자: ${deathText}`
+        ],
+        'decedent',
+        '',
+        null,
+        true,
+        { fracDisplay: { n: 1, d: 1 }, amount: getAmountNumber() },
+        true
+      );
+      html += `</div>`;
+
+      if (spouse) {
+        const spouseResult = spouse.alive ? findResultByNameAndRelation(spouse.name, ['배우자']) : null;
+        html += `<div class="tree-top-card tree-top-spouse">`;
+        html += createTreeCard(
+          '배우자',
+          spouse.name,
+          [
+            `생년월일: ${formatBirthText(spouse.birth)}`,
+            `상태: ${spouse.alive ? '생존' : '사망'}`
+          ],
+          getSpouseCardClass('main'),
+          '',
+          spouseResult,
+          !spouse.alive,
+          null,
+          spouse.alive
+        );
+        html += `</div>`;
+      }
+
+      html += `</div>`;
+
+      const childGroups = [];
+
+      const currentRoots = sortTreePersons(getTreeRoots('descendantsContainer'));
+      currentRoots.forEach(root => {
+        if (shouldRenderTreeNode(root)) childGroups.push(renderTreeBranch(root, false));
+      });
+
+      if (isOldLawMode) {
+        const hojuType = document.getElementById('hasHojuHeir').value;
+
+        if (hojuType === 'alive') {
+          const hojuName = document.getElementById('name_hoju').value.trim() || '장남';
+          const hojuBirth = digitsOnly(document.getElementById('hojuBirth').value.trim());
+          const hojuResult = findResultByNameAndRelation(hojuName, ['호주상속인', '자녀']);
+          childGroups.unshift(
+            createTreeCard(
+              '호주상속인(자녀)',
+              hojuName,
+              [`생년월일: ${formatBirthText(hojuBirth)}`],
+              `gen-1`,
+              '호주',
+              hojuResult,
+              false,
+              null,
+              true
+            )
+          );
+        }
+
+        if (hojuType === 'dead_branch') {
+          childGroups.unshift(buildDeadHojuBranchHtml());
+        }
+
+        const oldSonsRoots = sortTreePersons(getTreeRoots('oldSonsTree'));
+        oldSonsRoots.forEach(root => {
+          if (shouldRenderTreeNode(root)) childGroups.push(renderTreeBranch(root, true));
+        });
+
+        const oldUnmRoots = sortTreePersons(getTreeRoots('oldUnmDaughtersTree'));
+        oldUnmRoots.forEach(root => {
+          if (shouldRenderTreeNode(root)) childGroups.push(renderTreeBranch(root, true));
+        });
+
+        const oldMarRoots = sortTreePersons(getTreeRoots('oldMarDaughtersTree'));
+        oldMarRoots.forEach(root => {
+          if (shouldRenderTreeNode(root)) childGroups.push(renderTreeBranch(root, true));
+        });
+      }
+
+      const parents = getSimplePersons('parentsContainer', 'parent', 1.0);
+      parents.forEach(p => {
+        const result = findResultByNameAndRelation(p.name, ['직계존속']);
+        childGroups.push(
+          createTreeCard(
+            '직계존속',
+            p.name,
+            [`생년월일: ${formatBirthText(p.birth)}`],
+            'simple',
+            '',
+            result,
+            false,
+            null,
+            true
+          )
+        );
+      });
+
+      const oldSiblings = getSimplePersons('oldSiblingsContainer', 'sibling', 1.0);
+      const newSiblings = getSimplePersons('newSiblingsContainer', 'sibling', 1.0);
+      [...oldSiblings, ...newSiblings].forEach(s => {
+        const result = findResultByNameAndRelation(s.name, ['형제자매']);
+        childGroups.push(
+          createTreeCard(
+            '형제자매',
+            s.name,
+            [`생년월일: ${formatBirthText(s.birth)}`],
+            'simple',
+            '',
+            result,
+            false,
+            null,
+            true
+          )
+        );
+      });
+
+      if (childGroups.length > 0) {
+        html += `<div class="tree-root-children"><ul>`;
+        childGroups.forEach(item => {
+          html += `<li>${item}</li>`;
+        });
+        html += `</ul></div>`;
+      }
+
+      html += `</li></ul></div>`;
+      return html;
+    }
+
+    function toggleFamilyTree() {
+      const panel = document.getElementById('familyTreePanel');
+      const canvas = document.getElementById('familyTreeCanvas');
+      const titleEl = document.getElementById('familyTreeDynamicTitle');
+      const birthText = formatBirthText(digitsOnly(document.getElementById('decedentBirth').value.trim()));
+
+      if (panel.classList.contains('hidden')) {
+        titleEl.textContent = `🎄 ${getDecedentName()}(${birthText})의 상속 지분 가계도`;
+        canvas.innerHTML = buildTreeHTMLFixed();
+        panel.classList.remove('hidden');
+        setTimeout(fitFamilyTreeToContainer, 50);
+      } else {
+        panel.classList.add('hidden');
+        canvas.innerHTML = '';
+      }
+    }
+
+    function fitFamilyTreeToContainer() {
+      const wrap = document.querySelector('.family-tree-canvas-wrap');
+      const fitArea = document.getElementById('familyTreeFitArea');
+      const canvas = document.getElementById('familyTreeCanvas');
+      const panel = document.getElementById('familyTreePanel');
+
+      if (!wrap || !fitArea || !canvas || !panel || panel.classList.contains('hidden')) return;
+      if (!canvas.firstElementChild) return;
+
+      fitArea.style.transform = 'scale(1)';
+      fitArea.style.height = 'auto';
+
+      const availableWidth = wrap.clientWidth - 10;
+      const naturalWidth = canvas.scrollWidth;
+      const naturalHeight = canvas.scrollHeight;
+
+      let scale = 1;
+      if (naturalWidth > availableWidth) {
+        scale = availableWidth / naturalWidth;
+      }
+
+      if (scale > 1) scale = 1;
+      if (scale < 0.45) scale = 0.45;
+
+      fitArea.style.transform = `scale(${scale})`;
+      fitArea.style.height = `${naturalHeight * scale}px`;
+    }
+
+    function printFamilyTree() {
+      const canvas = document.getElementById('familyTreeCanvas');
+      const birthText = formatBirthText(digitsOnly(document.getElementById('decedentBirth').value.trim()));
+      const title = `${getDecedentName()}(${birthText})의 상속 지분 가계도`;
+
+      if (!canvas.innerHTML.trim()) {
+        canvas.innerHTML = buildTreeHTMLFixed();
+      }
+
+      const popup = window.open('', '_blank', 'width=1400,height=1000');
+      if (!popup) {
+        alert('팝업이 차단되어 가계도 출력 창을 열 수 없습니다. 브라우저 팝업 허용 후 다시 시도해주세요.');
+        return;
+      }
+
+      popup.document.write(`
+        <!DOCTYPE html>
+        <html lang="ko">
+        <head>
+          <meta charset="UTF-8">
+          <title>${escapeHTML(title)}</title>
+          <style>
+            * { box-sizing: border-box; }
+            body {
+              font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+              margin: 20px;
+              color: #222;
+              background: #fff;
+              -webkit-print-color-adjust: exact;
+              print-color-adjust: exact;
+            }
+
+            .title {
+              text-align: center;
+              font-size: 24px;
+              font-weight: 700;
+              color: #1a73e8;
+              margin-bottom: 20px;
+              line-height: 1.5;
+            }
+
+            .org-tree { display: flex; justify-content: center; width: 100%; }
+
+            .org-tree ul {
+              padding-top: 20px;
+              position: relative;
+              display: flex;
+              justify-content: center;
+              align-items: flex-start;
+              padding-left: 0;
+              margin: 0;
+              gap: 4px;
+            }
+
+            .org-tree li {
+              list-style-type: none;
+              text-align: center;
+              position: relative;
+              padding: 20px 5px 0 5px;
+            }
+
+            .org-tree li::before,
+            .org-tree li::after {
+              content: '';
+              position: absolute;
+              top: 0;
+              right: 50%;
+              border-top: 2px solid #bdd5f3;
+              width: 50%;
+              height: 20px;
+            }
+
+            .org-tree li::after {
+              right: auto;
+              left: 50%;
+              border-left: 2px solid #bdd5f3;
+            }
+
+            .org-tree li:only-child::after,
+            .org-tree li:only-child::before { display: none; }
+
+            .org-tree li:only-child { padding-top: 0; }
+
+            .org-tree li:first-child::before,
+            .org-tree li:last-child::after { border: 0 none; }
+
+            .org-tree li:last-child::before {
+              border-right: 2px solid #bdd5f3;
+              border-radius: 0 6px 0 0;
+            }
+
+            .org-tree li:first-child::after { border-radius: 6px 0 0 0; }
+
+            .org-tree ul ul::before {
+              content: '';
+              position: absolute;
+              top: 0;
+              left: 50%;
+              border-left: 2px solid #bdd5f3;
+              width: 0;
+              height: 20px;
+            }
+
+            .tree-top-pair {
+              display: flex;
+              justify-content: center;
+              align-items: flex-start;
+              gap: 18px;
+              margin-bottom: 8px;
+            }
+
+            .tree-top-card { position: relative; }
+
+            .tree-top-spouse::before {
+              content: '';
+              position: absolute;
+              left: -18px;
+              top: 48px;
+              width: 18px;
+              border-top: 2px solid #bdd5f3;
+            }
+
+            .tree-person-pair {
+              display: flex;
+              justify-content: center;
+              align-items: flex-start;
+              gap: 16px;
+              position: relative;
+            }
+
+            .tree-person-pair .tree-card-wrap { position: relative; }
+
+            .tree-person-pair .tree-card-wrap.spouse::before {
+              content: '';
+              position: absolute;
+              left: -16px;
+              top: 48px;
+              width: 16px;
+              border-top: 2px solid #bdd5f3;
+            }
+
+            .tree-root-children { display: flex; justify-content: center; position: relative; }
+            .tree-root-children > ul { padding-top: 10px; }
+
+            .tree-root-children > ul::before,
+            .tree-branch-children > ul::before {
+              top: -8px !important;
+              height: 18px !important;
+            }
+
+            .tree-branch-children { position: relative; margin-top: 8px; }
+            .tree-branch-children > ul { padding-top: 10px; }
+
+            .tree-card {
+              display: inline-block;
+              width: 180px;
+              min-height: 120px;
+              padding: 10px 10px 12px;
+              border-radius: 14px;
+              border: 2px solid #d5dbe1;
+              background: #fff;
+              -webkit-print-color-adjust: exact;
+              print-color-adjust: exact;
+            }
+
+            .tree-card.decedent {
+              border-color: #1a73e8;
+              background: #dcecff;
+            }
+
+            .tree-card.spouse-main {
+              border-color: #0f9d94;
+              background: #d9f6f2;
+            }
+
+            .tree-card.branch-spouse {
+              border-color: #26a69a;
+              background: #e0faf5;
+            }
+
+            .tree-card.gen-1 {
+              border-color: #4e79a7;
+              background: #e7f1ff;
+            }
+
+            .tree-card.gen-2 {
+              border-color: #34a853;
+              background: #e3f6e8;
+            }
+
+            .tree-card.gen-3 {
+              border-color: #f4b400;
+              background: #fff4cc;
+            }
+
+            .tree-card.gen-4 {
+              border-color: #8e63ce;
+              background: #f0e7ff;
+            }
+
+            .tree-card.simple {
+              border-color: #7b1fa2;
+              background: #f2e8ff;
+            }
+
+            .tree-card.dead {
+              border-color: #dc3545 !important;
+              background: #ffe3e6 !important;
+            }
+
+            .tree-role {
+              font-size: 11px;
+              font-weight: 700;
+              color: #5f6368;
+              margin-bottom: 5px;
+            }
+
+            .tree-name {
+              font-size: 15px;
+              font-weight: 700;
+              color: #174ea6;
+              line-height: 1.35;
+            }
+
+            .tree-card.spouse-main .tree-name { color: #0b6b65; }
+            .tree-card.branch-spouse .tree-name { color: #16756d; }
+            .tree-card.gen-1 .tree-name { color: #174ea6; }
+            .tree-card.gen-2 .tree-name { color: #1f6e35; }
+            .tree-card.gen-3 .tree-name { color: #8a6300; }
+            .tree-card.gen-4 .tree-name { color: #663399; }
+            .tree-card.simple .tree-name { color: #6a1b9a; }
+            .tree-card.dead .tree-name { color: #8b2f39 !important; }
+
+            .tree-meta {
+              margin-top: 7px;
+              font-size: 11px;
+              line-height: 1.45;
+              color: #4d5b75;
+              white-space: normal;
+            }
+
+            .tree-card.spouse-main .tree-meta { color: #3f6f6a; }
+            .tree-card.branch-spouse .tree-meta { color: #4a6f6a; }
+            .tree-card.gen-1 .tree-meta { color: #4d5b75; }
+            .tree-card.gen-2 .tree-meta { color: #40624a; }
+            .tree-card.gen-3 .tree-meta { color: #6b6138; }
+            .tree-card.gen-4 .tree-meta { color: #5f5377; }
+            .tree-card.dead .tree-meta { color: #7a4a52 !important; }
+
+            .tree-share {
+              margin-top: 8px;
+              padding-top: 6px;
+              border-top: 1px dashed rgba(26,115,232,0.18);
+              font-size: 11px;
+              line-height: 1.5;
+              color: #1a73e8;
+              font-weight: 700;
+            }
+
+            .tree-card.spouse-main .tree-share {
+              color: #0b6b65;
+              border-top-color: rgba(15,157,148,0.28);
+            }
+
+            .tree-card.branch-spouse .tree-share {
+              color: #16756d;
+              border-top-color: rgba(38,166,154,0.28);
+            }
+
+            .tree-card.gen-1 .tree-share {
+              color: #174ea6;
+              border-top-color: rgba(78,121,167,0.28);
+            }
+
+            .tree-card.gen-2 .tree-share {
+              color: #1f6e35;
+              border-top-color: rgba(52,168,83,0.25);
+            }
+
+            .tree-card.gen-3 .tree-share {
+              color: #8a6300;
+              border-top-color: rgba(244,180,0,0.35);
+            }
+
+            .tree-card.gen-4 .tree-share {
+              color: #663399;
+              border-top-color: rgba(142,99,206,0.28);
+            }
+
+            .tree-card.simple .tree-share {
+              color: #6a1b9a;
+              border-top-color: rgba(123,31,162,0.25);
+            }
+
+            .tree-card.dead .tree-share {
+              color: #8b2f39 !important;
+              border-top-color: rgba(220,53,69,0.18) !important;
+            }
+
+            .tree-badge {
+              display: inline-block;
+              margin-top: 8px;
+              padding: 4px 8px;
+              border-radius: 999px;
+              font-size: 11px;
+              font-weight: 700;
+              background: #eef3fd;
+              color: #1a73e8;
+            }
+
+            .tree-card.spouse-main .tree-badge {
+              background: #dff7f3;
+              color: #0b6b65;
+            }
+
+            .tree-card.branch-spouse .tree-badge {
+              background: #e5faf6;
+              color: #16756d;
+            }
+
+            .tree-card.gen-1 .tree-badge {
+              background: #e7f1ff;
+              color: #174ea6;
+            }
+
+            .tree-card.gen-2 .tree-badge {
+              background: #e6f4ea;
+              color: #1f6e35;
+            }
+
+            .tree-card.gen-3 .tree-badge {
+              background: #fff7db;
+              color: #8a6300;
+            }
+
+            .tree-card.gen-4 .tree-badge {
+              background: #f2e8ff;
+              color: #663399;
+            }
+
+            .tree-card.dead .tree-badge {
+              background: #ffe3e6 !important;
+              color: #8b2f39 !important;
+            }
+
+            .copyright {
+              margin-top: 30px;
+              text-align: center;
+              font-size: 12px;
+              color: #777;
+            }
+          </style>
+        </head>
+        <body>
+          <div class="title">${escapeHTML(title)}</div>
+          ${canvas.innerHTML}
+          <div class="copyright">© 2027 Taehyeok Kwon. All rights reserved.</div>
+        </body>
+        </html>
+      `);
+
+      popup.document.close();
+      popup.focus();
+      setTimeout(() => popup.print(), 500);
+    }
+
+    function escapeHTML(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function escapeCSV(value) {
+      const str = String(value ?? '');
+      if (/[",\n]/.test(str)) return `"${str.replace(/"/g, '""')}"`;
+      return str;
+    }
+
+    function saveResultAsCSV() {
+      if (!latestResults || latestResults.length === 0) {
+        alert('먼저 계산 결과를 생성해주세요.');
+        return;
+      }
+
+      const csvRows = [];
+
+      if (latestDecedentInfo) {
+        csvRows.push([escapeCSV('피상속인 성명'), escapeCSV(latestDecedentInfo.name)].join(','));
+        csvRows.push([escapeCSV('피상속인 생년월일'), escapeCSV(formatBirthText(latestDecedentInfo.birth))].join(','));
+        csvRows.push([escapeCSV('피상속인 사망일자'), escapeCSV(formatBirthText(latestDecedentInfo.death))].join(','));
+        csvRows.push('');
+      }
+
+      csvRows.push([
+        '상속인 성명', '생년월일', '피상속인과의 관계', '민법상 지분', '상속 지분 분수', '산출 상속 금액', '비고'
+      ].map(escapeCSV).join(','));
+
+      let totalAmount = 0;
+      const displayResults = sortResultsForDisplay([...latestResults]);
+
+      displayResults.forEach(res => {
+        totalAmount += res.amount;
+        csvRows.push([
+          res.name,
+          formatBirthText(res.birth),
+          res.relationLabel || '-',
+          formatWeightExpr(res),
+          res.fraction,
+          res.amount,
+          res.note || ''
+        ].map(escapeCSV).join(','));
+      });
+
+      csvRows.push([
+        '[ 총 합계 ]', '-', '-', formatWeight(latestTotalWeight), '1 / 1', totalAmount, '-'
+      ].map(escapeCSV).join(','));
+
+      const csvContent = "\uFEFF" + csvRows.join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const now = new Date();
+      const fileName = `상속지분계산결과_${now.getFullYear()}${String(now.getMonth()+1).padStart(2,'0')}${String(now.getDate()).padStart(2,'0')}_${String(now.getHours()).padStart(2,'0')}${String(now.getMinutes()).padStart(2,'0')}${String(now.getSeconds()).padStart(2,'0')}.csv`;
+
+      a.href = url;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function saveResultAsPDF() {
+      const resultContainer = document.getElementById('resultContainer');
+      if (!resultContainer || resultContainer.style.display === 'none') {
+        alert('먼저 계산 결과를 생성해주세요.');
+        return;
+      }
+
+      const captureClone = document.getElementById('captureArea').cloneNode(true);
+
+      const familyTreeInClone = captureClone.querySelector('#familyTreePanel');
+      if (familyTreeInClone) familyTreeInClone.remove();
+
+      const appliedLawInClone = captureClone.querySelector('#appliedLawInfo');
+      if (appliedLawInClone) appliedLawInClone.remove();
+
+      const warningInClone = captureClone.querySelector('#calculationWarnings');
+      if (warningInClone && warningInClone.style.display === 'none') {
+        warningInClone.remove();
+      }
+
+      const noteHtml = `<div style="margin-top:16px; font-size:12px; color:#555; line-height:1.6;">${escapeHTML(document.getElementById('lawNote').innerText)}</div>`;
+
+      const popup = window.open('', '_blank', 'width=1200,height=900');
+      if (!popup) {
+        alert('팝업이 차단되어 PDF 저장 창을 열 수 없습니다. 브라우저에서 팝업 허용 후 다시 시도해주세요.');
+        return;
+      }
+
+      popup.document.write(`
+        <!DOCTYPE html>
+        <html lang="ko">
+        <head>
+          <meta charset="UTF-8">
+          <title>한눈에 보는 법정상속 지분 계산기 (v7.75)</title>
+          <style>
+            body {
+              font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+              margin: 24px;
+              color: #222;
+            }
+            h3 { margin-top: 0; color: #1a73e8; }
+            table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+            th, td { border: 1px solid #ccc; padding: 8px 6px; text-align: center; white-space: nowrap; }
+            th { background: #f3f6fb; }
+            .warn-box {
+              background: #fff8e1;
+              border: 1px solid #ffe082;
+              color: #8a5700;
+              padding: 10px 12px;
+              border-radius: 8px;
+              margin-bottom: 14px;
+              font-size: 12px;
+              line-height: 1.5;
+            }
+            .decedent-summary {
+              background: #ffffff;
+              border: 1px solid #d9e2f2;
+              border-radius: 10px;
+              padding: 14px;
+              margin-bottom: 14px;
+              line-height: 1.7;
+              font-size: 14px;
+            }
+            .mobile-cards { display: none !important; }
+            .family-tree-panel { display: none !important; }
+            .result-actions { display: none !important; }
+            .btn-tree { display: none !important; }
+            .copyright {
+              margin-top: 24px;
+              text-align: center;
+              font-size: 12px;
+              color: #777;
+            }
+          </style>
+        </head>
+        <body>
+          ${captureClone.innerHTML}
+          ${noteHtml}
+          <div class="copyright">© 2027 Taehyeok Kwon. All rights reserved.</div>
+        </body>
+        </html>
+      `);
+
+      popup.document.close();
+      popup.focus();
+      setTimeout(() => popup.print(), 500);
+    }
+  </script>
+</body>
+</html>
